@@ -121,3 +121,42 @@ body {
     height: 492px;
     background-color: #ACACAC;
 }
+
+.hero-section {
+    padding: 80px 84px;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.hero-kiri {
+    max-width: 633px;
+}
+
+.hero-judul {
+    font-size: 64px;
+    font-weight: 700;
+    color: #122F54;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.hero-subjudul {
+    font-size: 20px;
+    font-weight: 300;
+    color: #122F54;
+    margin-bottom: 32px;
+}
+.hero-subjudul {
+    font-size: 20px;
+    font-weight: 300;
+    color: #122F54;
+    margin-bottom: 32px;
+}
+
+.hero-deskripsi {
+    font-size: 20px;
+    font-weight: 400;
+    color: #122F54;
+    line-height: 1.5;
+    max-width: 618px;
+    margin-bottom: 48px;
+}
