@@ -10,6 +10,7 @@ body {
     color: #122F54;
 }
 
+/* navbar */
 .navbar-utama {
     background-color: #122F54;
     min-height: 80px;
@@ -51,7 +52,7 @@ body {
     font-weight: 400;
 }
 
-.menu-tengah a:hover{
+.menu-tengah a:hover {
     color: #F7B648;
 }
 
@@ -83,6 +84,148 @@ body {
     background-color: #F7B648;
 }
 
+/* konten utama */
+.kontainer-laporan {
+    max-width: 1020px;
+    margin: 36px auto 72px;
+    padding: 0 24px;
+}
+
+.header-laporan {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.ikon-danger {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.judul-laporan {
+    font-size: 28px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0 0 4px;
+}
+
+.subjudul-laporan {
+    font-size: 13px;
+    color: #4B5563;
+    margin: 0;
+}
+
+/* filter */
+.baris-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.btn-filter {
+    background-color: #FFFFFF;
+    color: #122F54;
+    border: 1.5px solid #122F54;
+    border-radius: 20px;
+    padding: 5px 16px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-filter:hover {
+    background-color: #F4F7FB;
+}
+
+.btn-filter.aktif-filter {
+    background-color: #122F54;
+    color: #FFFFFF;
+}
+
+.judul-seksi {
+    font-size: 20px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 16px;
+}
+
+/* daftar item laporan */
+.daftar-laporan {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.item-laporan {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 6px 0;
+}
+
+.kiri-laporan {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.thumb-produk {
+    width: 68px;
+    height: 68px;
+    background-color: #E5E7EB;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.judul-item {
+    font-size: 17px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 3px;
+}
+
+.pelapor-item {
+    font-size: 12px;
+    color: #6B7280;
+}
+
+.kanan-laporan {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.tanggal-laporan {
+    font-size: 12px;
+    color: #122F54;
+}
+
+.tombol-detail {
+    background-color: #FBC05D;
+    color: #122F54;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 6px 18px;
+    border-radius: 16px;
+}
+
+.tombol-detail:hover {
+    background-color: #F7B648;
+    color: #122F54;
+}
+
+/* footer */
 .footer-utama {
     background-color: #122F54;
     color: #FFFFFF;
