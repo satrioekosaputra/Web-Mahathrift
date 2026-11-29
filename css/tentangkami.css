@@ -194,3 +194,58 @@ body {
     line-height: 1.4;
 }
 
+.footer {
+  margin-top: 40px;
+  background-color: #122F54;
+  color: #FFFFFF;
+  padding-block: 40px;
+  text-align: center;
+}
+
+p.JudulFooter {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin-bottom: 0;
+  text-align: left;
+  padding-left: 120px;
+  padding-right: 217px;
+}
+
+p.Tagline {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #FFFFFF;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+#KontakFooter {
+  text-align: right;
+  padding-right: 120px;
+}
+
+.LogoFooter {
+  margin: 4px;
+}
+
+.Garis {
+  width: 1000px;
+  max-width: 90%;
+  margin: 40px auto 0 auto;
+  border-color: #FFFFFF;
+}
+
+#HakCiptaF {
+  margin: 0;
+}
+
+p.HakCipta {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.6);
+}
