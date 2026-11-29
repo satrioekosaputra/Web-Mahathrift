@@ -91,6 +91,76 @@ body {
   background-color: var(--warna-kuning);
 }
 
+.daftar-laporan {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.item-laporan {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 6px 0;
+}
+
+.kiri-laporan {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.thumb-produk {
+  width: 68px;
+  height: 68px;
+  background-color: #E5E7EB;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.judul-item {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--warna-teks);
+  margin-bottom: 3px;
+}
+
+.pelapor-item {
+  font-size: 12px;
+  color: #6B7280;
+}
+
+.kanan-laporan {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.tanggal-laporan {
+  font-size: 12px;
+  color: var(--warna-biru);
+}
+
+.tombol-detail {
+  background-color: var(--warna-kuning);
+  color: var(--warna-biru);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px 18px;
+  border-radius: 16px;
+}
+
+.tombol-detail:hover {
+  background-color: color-mix(in srgb, var(--warna-kuning) 80%, transparent);
+  color: var(--warna-biru);
+}
+
 .footer {
   margin-top: 40px;
   background-color: var(--warna-biru);
