@@ -22,7 +22,10 @@ body {
   color: var(--warna-putih);
   padding-block: 14px;
 }
-
+.Logo img {
+   height: 40px; width: auto; 
+   padding-right: 16px;
+  }
 .navbar-brand{
   font-weight: 700;
 
@@ -40,15 +43,17 @@ padding: 56px 42px
 }
 
 .heroJudul{
-    font-size: 32px;
+    font-size: 40px;
     font-weight: 800;  
-    line-height: 40px;
+    line-height: auto;
     color: var(--warna-biru);
 }
 
 .heroSubJudul{
    font-size: 16px;
     color: var(--warna-biru);
+    width: 400px;
+    padding-top:8px;
 }
 
 .hero-img-box{
@@ -187,7 +192,7 @@ p.JudulFooter {
 
 p.Tagline {
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 500;
   color: var(--warna-putih);
   margin-bottom: 0;
