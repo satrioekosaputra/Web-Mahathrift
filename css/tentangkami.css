@@ -80,17 +80,28 @@ body {
     color: #F7B648;
 }
 
+/* HERO SECTION */
+.hero-section {
+    padding: 80px 84px;
+}
+
+.hero-kiri {
+    max-width: 633px;
+}
+
 .hero-judul {
     font-size: 64px;
     font-weight: 700;
     color: #122F54;
     line-height: 1.1;
+    margin-bottom: 8px;
 }
 
 .hero-subjudul {
     font-size: 20px;
     font-weight: 300;
     color: #122F54;
+    margin-bottom: 32px;
 }
 
 .hero-deskripsi {
@@ -98,6 +109,8 @@ body {
     font-weight: 400;
     color: #122F54;
     line-height: 1.5;
+    max-width: 618px;
+    margin-bottom: 48px;
 }
 
 .tombol-kategori {
@@ -122,36 +135,25 @@ body {
     background-color: #ACACAC;
 }
 
-.hero-kiri {
-    max-width: 633px;
+.mengapa-section {
+    padding: 40px 84px 100px 84px;
 }
 
-.hero-judul {
+.mengapa-header {
+    gap: 16px;
+    margin-bottom: 48px;
+}
+
+.mengapa-judul {
     font-size: 64px;
     font-weight: 700;
     color: #122F54;
-    line-height: 1.1;
-    margin-bottom: 8px;
+    line-height: 1.15;
 }
 
-.hero-subjudul {
-    font-size: 20px;
-    font-weight: 300;
-    color: #122F54;
-    margin-bottom: 32px;
-}
-.hero-subjudul {
-    font-size: 20px;
-    font-weight: 300;
-    color: #122F54;
-    margin-bottom: 32px;
-}
-
-.hero-deskripsi {
-    font-size: 20px;
+.mengapa-tanda-tanya {
+    font-size: 96px;
     font-weight: 400;
     color: #122F54;
-    line-height: 1.5;
-    max-width: 618px;
-    margin-bottom: 48px;
+    line-height: 1;
 }
