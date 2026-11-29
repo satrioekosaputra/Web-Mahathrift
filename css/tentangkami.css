@@ -126,3 +126,15 @@ body {
     padding: 80px 84px;
     border-bottom: 1px solid #E5E7EB;
 }
+
+.hero-kiri {
+    max-width: 633px;
+}
+
+.hero-judul {
+    font-size: 64px;
+    font-weight: 700;
+    color: #122F54;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
