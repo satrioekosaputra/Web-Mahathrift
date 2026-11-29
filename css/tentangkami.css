@@ -179,3 +179,17 @@ body {
     height: 36px;
     object-fit: contain;
 }
+
+.judul-kartu {
+    font-size: 20px;
+    font-weight: 700;
+    color: #122F54;
+    margin-bottom: 6px;
+}
+
+.deskripsi-kartu {
+    font-size: 14px;
+    font-weight: 400;
+    color: #122F54;
+    line-height: 1.4;
+}
