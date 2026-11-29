@@ -91,6 +91,67 @@ body {
   background-color: var(--warna-kuning);
 }
 
+.kontainer-laporan {
+  max-width: 1020px;
+  margin: 36px auto 72px;
+  padding: 0 24px;
+}
+
+.header-laporan {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.ikon-danger {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.judul-laporan {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--warna-teks);
+  margin: 0 0 4px;
+}
+
+.subjudul-laporan {
+  font-size: 13px;
+  color: #4B5563;
+  margin: 0;
+}
+
+.baris-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.btn-filter {
+  background-color: var(--warna-putih);
+  color: var(--warna-biru);
+  border: 1.5px solid var(--warna-biru);
+  border-radius: 20px;
+  padding: 5px 16px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-filter:hover {
+  background-color: color-mix(in srgb, var(--warna-biru) 6%, transparent);
+}
+
+.btn-filter.aktif-filter {
+  background-color: var(--warna-biru);
+  color: var(--warna-putih);
+}
+
 .daftar-laporan {
   display: flex;
   flex-direction: column;
