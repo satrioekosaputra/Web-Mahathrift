@@ -138,3 +138,10 @@ body {
     line-height: 1.1;
     margin-bottom: 8px;
 }
+
+.hero-subjudul {
+    font-size: 20px;
+    font-weight: 300;
+    color: #122F54;
+    margin-bottom: 32px;
+}
