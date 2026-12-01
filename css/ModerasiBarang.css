@@ -120,7 +120,7 @@ text-align: left;
 .Produk {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 8px;
   justify-content: flex-start;
 }
 .produk-gambar {
@@ -196,10 +196,10 @@ text-align: left;
   background-color: var(--warna-putih);
   border-radius: 10px;
   border: 1.5px solid transparent;
-  box-shadow: color-mix(var(--warna-kuning), 50% transparent) 0px 2px 5px;
+  box-shadow: color-mix(var(--warna-putih), 50% transparent) 0px 2px 5px;
   transition: box-shadow 0.3s ease;
 }
 .produk:hover {
-  box-shadow: color-mix(var(--warna-kuning), 50% transparent) 0px 2px 10px;
+  box-shadow: color-mix(var(--warna-kuning), 70% transparent) 0px 2px 10px;
   transform: translateY(-2px);
 }
