@@ -58,3 +58,44 @@ text-align: left;
   color: color-mix(var(--warna-teks), 50% transparent);
   margin-top: 4px;
 }
+
+.Ringkasan {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin: 32px 42px;
+}
+.KotakR{
+  background-color: var(--warna-kuning);
+  width: 300px;
+  height: 147px;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.IsiKotakR {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 100%;
+}
+
+.IsiKotakR img {
+  width: 40px;
+  height: 40px;
+  margin-right: 16px;
+}
+.JudulKotakR {
+  margin-top:24px;
+  font-size: 16px;
+  font-weight: semi-bold;
+  color: var(--warna-teks);
+}
+
+.Angka {
+  font-size: 35px;
+  font-weight: bold;
+  color: var(--warna-teks);
+  margin-top: 0px;
+}
+
