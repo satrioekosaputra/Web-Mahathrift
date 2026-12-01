@@ -4,66 +4,73 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profil Mahathrift</title>
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
 
     <!-- navbar -->
-    <nav>
-        <div>
-            <a href="#">Mahathrift</a>
+ <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
 
-            <ul>
-                <li><a href="#">Beranda</a></li>
-                <li><a href="#">Kategori</a></li>
-                <li><a href="#">Tentang Kami</a></li>
-                <li><a href="#">Pusat Bantuan</a></li>
-                <li><a href="#">Iklan</a></li>
-            </ul>
+        <a class="navbar-brand fw-bold" href="#">
+            Mahathrift
+        </a>
 
-            <button>+ Jual</button>
-            <a href="#">Profil</a>
-        </div>
-    </nav>
-
-    <!-- profil -->
-    <main>
-
-        <div>
-            <a href="#">Beranda</a> &gt; Profil
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="#">Beranda</a>
+            <a class="nav-link" href="#">Kategori</a>
+            <a class="nav-link" href="#">Tentang Kami</a>
+            <a class="nav-link" href="#">Pusat Bantuan</a>
+            <a class="nav-link" href="#">Iklan</a>
         </div>
 
-        <h1>Profil Saya</h1>
+        <a href="#" class="btn btn-primary ms-3">Jual</a>
+        <a href="#" class="nav-link">Profil</a>
 
-        <section>
+    </div>
+</nav>
+
+   <!-- profil -->
+<main class="container">
+
+    <!-- breadcrumb -->
+    <div class="profil-breadcrumb">
+        <a href="#">Beranda</a> &gt; Profil
+    </div>
+
+    <!-- judul -->
+    <h1 class="profil-title">Profil Saya</h1>
+
+    <section>
+        <div>
+            <div>Foto Profil</div>
+
             <div>
-                <div>Foto Profil</div>
-
-                <div>
-                    <h3>Ayessha</h3>
-                    <p>ayessha@gmail.com</p>
-                </div>
-
-                <div>
-                    <div>
-                        <strong>12</strong>
-                        <p>Barang Terjual</p>
-                    </div>
-
-                    <div>
-                        <strong>12</strong>
-                        <p>Barang Disimpan</p>
-                    </div>
-
-                    <div>
-                        <strong>12</strong>
-                        <p>Barang Dipasarkan</p>
-                    </div>
-                </div>
+                <h3>Ayessha</h3>
+                <p>ayessha@gmail.com</p>
             </div>
 
-            <button>Edit Profil</button>
-        </section>
+            <div>
+                <div>
+                    <strong>12</strong>
+                    <p>Barang Terjual</p>
+                </div>
+
+                <div>
+                    <strong>12</strong>
+                    <p>Barang Disimpan</p>
+                </div>
+
+                <div>
+                    <strong>12</strong>
+                    <p>Barang Dipasarkan</p>
+                </div>
+            </div>
+        </div>
+
+        <button>Edit Profil</button>
+    </section>
 
         <!-- pilihan profil -->
         <div>
