@@ -103,10 +103,40 @@
   font-size: 24px;
   font-weight: 500;
   color: var(--biru);
-  margin-bottom: 8px;
+  margin-bottom: 20px;
   margin-top: 25px;
 }
-
+.lokasi-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--putih);
+  border: 1.5px solid var(--biru);
+  border-radius: 13px;
+  padding: 8px 18px;
+}
+.lokasi-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+.filter-cek{
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+.kotak-cek {
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--biru);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 /* garis pemisah vertikal antara filter dan daftar produk */
 @media (min-width: 768px) {
   .kolom-filter {
