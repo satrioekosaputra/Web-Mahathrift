@@ -80,3 +80,165 @@ body {
 .grup-akun a:hover {
     color: #F7B648;
 }
+
+.detail-produk-container {
+    padding: 56px 84px 100px 84px;
+}
+
+.breadcrumb-produk {
+    gap: 14px;
+    margin-bottom: 42px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.breadcrumb-produk a {
+    color: #122F54;
+    text-decoration: none;
+}
+
+.breadcrumb-produk a:hover {
+    color: #F7B648;
+}
+
+.pemisah-breadcrumb {
+    color: #122F54;
+    font-size: 20px;
+}
+
+.aktif-breadcrumb {
+    color: #122F54;
+    font-weight: 600;
+}
+
+.bagian-atas-produk {
+    margin-bottom: 56px;
+}
+
+.kotak-gambar-produk {
+    width: 100%;
+    max-width: 500px;
+    height: 500px;
+    background-color: #FFFFFF;
+}
+
+.gambar-produk-utama {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.kolom-info-produk {
+    padding-left: 40px;
+}
+
+.judul-produk {
+    font-size: 32px;
+    font-weight: 600;
+    color: #122F54;
+    margin-bottom: 12px;
+}
+
+.baris-rating {
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.ikon-bintang {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.teks-rating {
+    font-size: 16px;
+    font-weight: 600;
+    color: #122F54;
+}
+
+.lokasi-produk {
+    gap: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #122F54;
+    margin-top: 6px;
+}
+
+.ikon-lokasi {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.harga-produk {
+    font-size: 48px;
+    font-weight: 700;
+    color: #122F54;
+    line-height: 1.2;
+    margin-bottom: 52px;
+}
+
+.baris-aksi-produk {
+    margin-bottom: 24px;
+}
+
+.grup-badge {
+    gap: 16px;
+}
+
+.badge-produk {
+    background-color: #122F54;
+    color: #FFFFFF;
+    height: 52px;
+    padding: 0 28px;
+    border-radius: 22px;
+    font-size: 20px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.grup-tombol-kontak {
+    gap: 17px;
+}
+
+.tombol-bulat-kontak {
+    width: 60px;
+    height: 60px;
+    background-color: #F7B648;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.tombol-bulat-kontak:hover {
+    background-color: #e5a336;
+    transform: scale(1.05);
+}
+
+.ikon-kontak {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.link-laporkan {
+    gap: 8px;
+    color: #D9534F;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.link-laporkan:hover {
+    text-decoration: underline;
+    color: #c9302c;
+}
+
+.ikon-laporkan {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
