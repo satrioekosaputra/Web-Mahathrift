@@ -15,7 +15,7 @@
 <body>
     <nav class="navbar-utama">
         <a href="index.html" class="brand-kiri">
-            <img src="img/logo.png" alt="Logo Mahathrift" class="logo-navbar">
+            <img src="img/logonama.png" alt="Logo Mahathrift" class="logo-navbar">
         </a>
 
         <ul class="menu-tengah">
@@ -36,140 +36,146 @@
     </nav>
 
     <main class="container kontainer-laporan">
-        <div class="header-laporan">
-            <img src="img/danger.png" alt="Peringatan Laporan" class="ikon-danger">
+        <div class="d-flex align-items-center gap-3 mb-4">
+            <img src="img/danger.png" alt="Peringatan Laporan" class="ikon-danger flex-shrink-0">
             <div>
-                <h1 class="judul-laporan">Laporan Pengguna</h1>
-                <p class="subjudul-laporan">Tinjau laporan dari pengguna terkait konten yang melanggar.</p>
+                <h1 class="judul-laporan mb-1">Laporan Pengguna</h1>
+                <p class="subjudul-laporan mb-0">Tinjau laporan dari pengguna terkait konten yang melanggar.</p>
             </div>
         </div>
 
-        <div class="baris-filter">
-            <button type="button" class="btn-filter aktif-filter">Semua (17)</button>
-            <button type="button" class="btn-filter">Barang (8)</button>
-            <button type="button" class="btn-filter">Akun (5)</button>
-            <button type="button" class="btn-filter">Lainnya (4)</button>
+        <div class="d-flex flex-wrap gap-2 mb-4">
+            <button type="button" class="btn-filter aktif-filter">Semua (6)</button>
+            <button type="button" class="btn-filter">Barang (2)</button>
+            <button type="button" class="btn-filter">Akun (2)</button>
+            <button type="button" class="btn-filter">Lainnya (2)</button>
         </div>
 
-        <h2 class="judul">Semua</h2>
+        <h2 class="judul mb-3">Semua</h2>
 
-        <div class="daftar-laporan">
-            <div class="item-laporan">
-                <div class="kiri-laporan">
-                    <div class="thumb-produk">
+        <div class="d-flex flex-column gap-3">
+            <!-- Barang 1 -->
+            <div class="row align-items-center gy-2 py-2">
+                <div class="col-md-7 d-flex align-items-center gap-3">
+                    <div class="thumb-produk flex-shrink-0">
                         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
                             <line x1="3" y1="6" x2="21" y2="6"></line>
                             <path d="M16 10a4 4 0 0 1-8 0"></path>
                         </svg>
                     </div>
-                    <div class="info-laporan">
+                    <div>
                         <div class="judul-item">Barang tidak sesuai deskripsi</div>
-                        <div class="pelapor-item">Dilaporkan oleh @naylaputri</div>
+                        <div class="pelapor-item">Dilaporkan oleh @ayessha</div>
                     </div>
                 </div>
-                <div class="kanan-laporan">
+                <div class="col-md-5 d-flex align-items-center justify-content-md-end gap-4">
                     <span class="tanggal-laporan">2 Juni 2026</span>
                     <a href="#" class="tombol-detail">Lihat Detail</a>
                 </div>
             </div>
 
-            <div class="item-laporan">
-                <div class="kiri-laporan">
-                    <div class="thumb-produk">
+            <!-- Barang 2 -->
+            <div class="row align-items-center gy-2 py-2">
+                <div class="col-md-7 d-flex align-items-center gap-3">
+                    <div class="thumb-produk flex-shrink-0">
                         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
                             <line x1="3" y1="6" x2="21" y2="6"></line>
                             <path d="M16 10a4 4 0 0 1-8 0"></path>
                         </svg>
                     </div>
-                    <div class="info-laporan">
-                        <div class="judul-item">Barang tidak sesuai deskripsi</div>
-                        <div class="pelapor-item">Dilaporkan oleh @naylaputri</div>
+                    <div>
+                        <div class="judul-item">Produk terindikasi barang palsu</div>
+                        <div class="pelapor-item">Dilaporkan oleh @alifagfr</div>
                     </div>
                 </div>
-                <div class="kanan-laporan">
-                    <span class="tanggal-laporan">2 Juni 2026</span>
+                <div class="col-md-5 d-flex align-items-center justify-content-md-end gap-4">
+                    <span class="tanggal-laporan">5 Juni 2026</span>
                     <a href="#" class="tombol-detail">Lihat Detail</a>
                 </div>
             </div>
 
-            <div class="item-laporan">
-                <div class="kiri-laporan">
-                    <div class="thumb-produk">
+            <!-- Akun 1 -->
+            <div class="row align-items-center gy-2 py-2">
+                <div class="col-md-7 d-flex align-items-center gap-3">
+                    <div class="thumb-produk flex-shrink-0">
                         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
                             <line x1="3" y1="6" x2="21" y2="6"></line>
                             <path d="M16 10a4 4 0 0 1-8 0"></path>
                         </svg>
                     </div>
-                    <div class="info-laporan">
-                        <div class="judul-item">Barang tidak sesuai deskripsi</div>
-                        <div class="pelapor-item">Dilaporkan oleh @naylaputri</div>
+                    <div>
+                        <div class="judul-item">Akun penjual terindikasi penipuan</div>
+                        <div class="pelapor-item">Dilaporkan oleh @satrioeko</div>
                     </div>
                 </div>
-                <div class="kanan-laporan">
-                    <span class="tanggal-laporan">2 Juni 2026</span>
+                <div class="col-md-5 d-flex align-items-center justify-content-md-end gap-4">
+                    <span class="tanggal-laporan">8 Juni 2026</span>
                     <a href="#" class="tombol-detail">Lihat Detail</a>
                 </div>
             </div>
 
-            <div class="item-laporan">
-                <div class="kiri-laporan">
-                    <div class="thumb-produk">
+            <!-- Akun 2 -->
+            <div class="row align-items-center gy-2 py-2">
+                <div class="col-md-7 d-flex align-items-center gap-3">
+                    <div class="thumb-produk flex-shrink-0">
                         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
                             <line x1="3" y1="6" x2="21" y2="6"></line>
                             <path d="M16 10a4 4 0 0 1-8 0"></path>
                         </svg>
                     </div>
-                    <div class="info-laporan">
-                        <div class="judul-item">Barang tidak sesuai deskripsi</div>
-                        <div class="pelapor-item">Dilaporkan oleh @naylaputri</div>
+                    <div>
+                        <div class="judul-item">Akun kloningan / menyalahgunakan identitas</div>
+                        <div class="pelapor-item">Dilaporkan oleh @zahrardhn</div>
                     </div>
                 </div>
-                <div class="kanan-laporan">
-                    <span class="tanggal-laporan">2 Juni 2026</span>
+                <div class="col-md-5 d-flex align-items-center justify-content-md-end gap-4">
+                    <span class="tanggal-laporan">11 Juni 2026</span>
                     <a href="#" class="tombol-detail">Lihat Detail</a>
                 </div>
             </div>
 
-            <div class="item-laporan">
-                <div class="kiri-laporan">
-                    <div class="thumb-produk">
+            <!-- Lainnya 1 -->
+            <div class="row align-items-center gy-2 py-2">
+                <div class="col-md-7 d-flex align-items-center gap-3">
+                    <div class="thumb-produk flex-shrink-0">
                         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
                             <line x1="3" y1="6" x2="21" y2="6"></line>
                             <path d="M16 10a4 4 0 0 1-8 0"></path>
                         </svg>
                     </div>
-                    <div class="info-laporan">
-                        <div class="judul-item">Barang tidak sesuai deskripsi</div>
-                        <div class="pelapor-item">Dilaporkan oleh @naylaputri</div>
+                    <div>
+                        <div class="judul-item">Spam promosi di luar topik jual beli</div>
+                        <div class="pelapor-item">Dilaporkan oleh @anggikmyp</div>
                     </div>
                 </div>
-                <div class="kanan-laporan">
-                    <span class="tanggal-laporan">2 Juni 2026</span>
+                <div class="col-md-5 d-flex align-items-center justify-content-md-end gap-4">
+                    <span class="tanggal-laporan">14 Juni 2026</span>
                     <a href="#" class="tombol-detail">Lihat Detail</a>
                 </div>
             </div>
 
-            <div class="item-laporan">
-                <div class="kiri-laporan">
-                    <div class="thumb-produk">
+            <!-- Lainnya 2 -->
+            <div class="row align-items-center gy-2 py-2">
+                <div class="col-md-7 d-flex align-items-center gap-3">
+                    <div class="thumb-produk flex-shrink-0">
                         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
                             <line x1="3" y1="6" x2="21" y2="6"></line>
                             <path d="M16 10a4 4 0 0 1-8 0"></path>
                         </svg>
                     </div>
-                    <div class="info-laporan">
-                        <div class="judul-item">Barang tidak sesuai deskripsi</div>
-                        <div class="pelapor-item">Dilaporkan oleh @naylaputri</div>
+                    <div>
+                        <div class="judul-item">Bahasa tidak pantas saat transaksi</div>
+                        <div class="pelapor-item">Dilaporkan oleh @joubast</div>
                     </div>
                 </div>
-                <div class="kanan-laporan">
-                    <span class="tanggal-laporan">2 Juni 2026</span>
+                <div class="col-md-5 d-flex align-items-center justify-content-md-end gap-4">
+                    <span class="tanggal-laporan">16 Juni 2026</span>
                     <a href="#" class="tombol-detail">Lihat Detail</a>
                 </div>
             </div>

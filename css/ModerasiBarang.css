@@ -1,0 +1,205 @@
+:root {
+  /* Warna */
+  --warna-biru: #122F54;
+  --warna-kuning: #F7B648;
+  --warna-putih: #ffffff;
+  --warna-teks: #000000;
+  --warna-merah: #dc3545;
+  --warna-hijau: #198754;
+  --max-width: 1440px; 
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--warna-teks); 
+}
+
+.frame-1440 {
+  max-width: var(--max-width);
+  margin-inline: auto;
+}
+
+.navbar-maha {
+  background-color: var(--warna-biru);
+  color: var(--warna-putih);
+  padding-block: 14px;
+}
+.Logo img {
+   height: 40px; width: auto; 
+   padding-right: 16px;
+  }
+.navbar-brand{
+  font-weight: 700;
+
+}
+
+
+.btn-jual {
+  background-color: var(--warna-kuning);
+  color: var(--warna-teks);
+  font-weight: 600;
+}
+
+.hero {
+ margin-top: 50px;
+ margin-left: 42px;
+text-align: left;
+}
+
+.heroJudul {
+  font-size: 40px;
+  font-weight: Bold;
+  color: var(--warna-teks);
+  margin-bottom: 4px;
+}
+
+.heroSubJudul {
+  font-size: 16px;
+  color: color-mix(var(--warna-teks), 50% transparent);
+  margin-top: 4px;
+}
+
+.SubNavigasi {
+  margin-top: 20px;
+  margin-left: 42px;
+  display: flex;
+  gap: 20px;
+  
+}
+.nav-pills .nav-link.active {
+  background-color: var(--warna-biru);
+  color: var(--warna-putih);
+  font-weight:semibold;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 4px 16px;
+  margin-right: 8px;
+}
+
+.nav-pills .nav-link {
+  background-color: var(--warna-putih);
+  color: var(--warna-biru);
+  font-weight: 550;
+  border-radius: 20px;
+  font-size: 14px;
+  border: 2px solid var(--warna-biru);
+  padding: 4px 16px;
+  margin-right: 8px;
+}
+
+.nav-link.active:hover {
+  background-color:color-mix(var(--warna-biru), 50% transparent);
+  border: 2px solid color-mix(var(--warna-biru), 50% transparent);
+  color: color-mix(var(--warna-putih), 50% transparent);
+  font-weight:semibold;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 4px 16px;
+  margin-right: 8px;
+}
+
+.nav-link:hover {
+  background-color: var(--warna-biru);
+  color: var(--warna-putih);
+  font-weight:semibold;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 4px 16px;
+  margin-right: 8px;
+
+}
+
+.rekomendasi {
+  padding: 130px 0 150px 0;
+}
+
+.DaftarProduk {
+  margin-top: 40px;
+  margin-left: 42px;
+}
+.Produk {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+.produk-gambar {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1.5px solid transparent;
+  margin-bottom: 12px;
+}
+.TeksProduk{
+  padding-left: 8px;
+  padding-bottom: 8px;
+  padding-right: 8px;
+}
+.produk-kategori {
+  display: inline-block;
+  background-color: var(--biru);
+  color: var(--putih);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 3px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.produk-nama {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.produk-kondisi {
+  font-size: 10px;
+  margin: 2px 0 8px 0;
+}
+
+.produk-harga {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.produk-lokasi {
+  font-size: 12px;
+  color: var(--abu);
+}
+.status-produk-M{
+  background-color: var(--warna-kuning);
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 10px;
+}
+.status-produk-DT{
+  background-color: var(--warna-merah);
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 10px;
+  color: var(--warna-putih);
+}
+
+.status-produk-DZ{
+  background-color: var(--warna-hijau);
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 10px;
+  color: var(--warna-putih);
+}
+.produk-lokasi img {
+  width: 12px;
+  height: 12px;
+}
+.produk{
+  background-color: var(--warna-putih);
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  box-shadow: color-mix(var(--warna-kuning), 50% transparent) 0px 2px 5px;
+  transition: box-shadow 0.3s ease;
+}
+.produk:hover {
+  box-shadow: color-mix(var(--warna-kuning), 50% transparent) 0px 2px 10px;
+  transform: translateY(-2px);
+}
