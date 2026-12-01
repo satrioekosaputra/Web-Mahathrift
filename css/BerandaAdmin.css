@@ -62,15 +62,15 @@ text-align: left;
 .Ringkasan {
   display: flex;
   flex-direction: row;
-  gap: 20px;
+  gap: 24px;
   margin: 32px 42px;
+  align-items: center;
 }
 .KotakR{
   background-color: var(--warna-kuning);
-  width: 300px;
+  width: 350px;
   height: 147px;
   border-radius: 10px;
-  padding: 24px;
 }
 
 .IsiKotakR {
@@ -78,6 +78,7 @@ text-align: left;
   flex-direction: row;
   align-items: center;
   height: 100%;
+  padding: 24px;
 }
 
 .IsiKotakR img {
@@ -85,17 +86,30 @@ text-align: left;
   height: 40px;
   margin-right: 16px;
 }
+
+.TeksKotakR {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.TeksKotakR p {
+  margin: 0;
+}
 .JudulKotakR {
-  margin-top:24px;
-  font-size: 16px;
-  font-weight: semi-bold;
+  font-size: 20px;
+  font-weight:550;
   color: var(--warna-teks);
 }
 
 .Angka {
   font-size: 35px;
-  font-weight: bold;
+  font-weight: Bold;
   color: var(--warna-teks);
-  margin-top: 0px;
 }
 
+.SubJudulKotakR {
+  font-size: 12px;
+  font-weight: medium;
+  margin-top: 2px;
+  line-height: 1;
+}
