@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kategori</title>
+
     <!-- font poppins -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
@@ -13,10 +14,11 @@
     <link rel="stylesheet" href="css/kategori.css" />
   </head>
   <body>
+
     <!-- navbar -->
-    <nav class="navbar navbar-expand-lg navbar-mahathrift">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-mahathrift">
       <div class="container-fluid px-4">
-        <a class="navbar-brand text-white fw-bold" href="#">
+        <a class="navbar-brand text-white fw-bold" href="index.html">
           <img src="img/logo1.png" alt="Logo" height="40" class="me-2" />
           Mahathrift
         </a>
@@ -33,10 +35,10 @@
         <div class="collapse navbar-collapse" id="menuUtama">
           <ul class="navbar-nav me-auto">
             <li class="nav-item">
-              <a class="nav-link active" href="index.html">Beranda</a>
+              <a class="nav-link" href="index.html">Beranda</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="kategori.html">Kategori</a>
+              <a class="nav-link active" href="kategori.html">Kategori</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#">Tentang Kami</a>
@@ -57,215 +59,233 @@
       </div>
     </nav>
 
+
     <main class="kategori">
-    <div class="isi">
 
       <h1 class="judul-halaman">Kategori</h1>
 
-      <!-- tombol kategori -->
-      <div class="d-flex flex-wrap gap-2">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 baris-atas">
+
+        <!-- tombol kategori -->
+        <div class="d-flex flex-wrap gap-2">
           <button class="chip chip-aktif" type="button">Semua</button>
           <button class="chip" type="button">Hobi</button>
           <button class="chip" type="button">Kebersihan</button>
           <button class="chip" type="button">Alat memasak</button>
           <button class="chip" type="button">Perlengkapan Kuliah</button>
           <button class="chip" type="button">Barang Gratis</button>
-        
-        <!-- search kategori produk -->
-          <div class="cari-produk">
-          <img src="img/search.png" alt="Cari">
-          <input type="text" placeholder="Cari nama produk...">
-        </div>
         </div>
 
-        <!-- filter kategori produk -->
-         <div class="row">
-          <div class="col-md-3">
-            <div class="filter">
-              <h2 class="filter-judul">Filter</h2>
-             <div class="filter-bagian">
+        <!-- search kategori produk -->
+        <div class="cari-produk">
+          <img src="img/search.png" alt="Cari" />
+          <input type="text" placeholder="Cari nama produk..." />
+        </div>
+
+      </div>
+
+
+      <div class="row">
+
+        <div class="col-md-3">
+          <div class="kolom-filter">
+
+            <h2 class="filter-judul">Filter</h2>
+
+            <!-- lokasi -->
+            <div class="filter-bagian">
               <h3 class="filter-lokasi">Lokasi</h3>
 
               <div class="lokasi-input">
-                <img src="img/lokasi1.png" alt="Lokasi" class="lokasi-icon">
-                <input type="text" placeholder="Jakarta Selatan">
+                <img src="img/lokasi1.png" alt="Lokasi" />
+                <input type="text" placeholder="Jakarta Selatan" />
               </div>
 
               <label class="d-flex align-items-center gap-2 filter-cek">
-                <input type="checkbox" class="form-check-input kotak-cek"> Jabodetabek
+                <input type="checkbox" class="form-check-input kotak-cek" /> Jabodetabek
               </label>
               <label class="d-flex align-items-center gap-2 filter-cek">
-                <input type="checkbox" class="form-check-input kotak-cek" checked> Jawa Barat
+                <input type="checkbox" class="form-check-input kotak-cek" checked /> Jawa Barat
               </label>
               <label class="d-flex align-items-center gap-2 filter-cek">
-                <input type="checkbox" class="form-check-input kotak-cek"> Jawa Timur
+                <input type="checkbox" class="form-check-input kotak-cek" /> Jawa Timur
               </label>
               <label class="d-flex align-items-center gap-2 filter-cek">
-                <input type="checkbox" class="form-check-input kotak-cek"> Kalimantan
+                <input type="checkbox" class="form-check-input kotak-cek" /> Kalimantan
               </label>
               <label class="d-flex align-items-center gap-2 filter-cek">
-                <input type="checkbox" class="form-check-input kotak-cek"> Sumatera
+                <input type="checkbox" class="form-check-input kotak-cek" /> Sumatera
               </label>
             </div>
 
-             <!-- harga -->
             <div class="filter-bagian">
               <h3 class="filter-harga">Harga</h3>
               <div class="d-flex gap-3">
-                <button type="button" class="btn1 btn-outline-secondary" placeholder="Min"> Min
-                <button type="button" class="btn2 btn-outline-secondary" placeholder="Max"> Max
+                <input type="number" class="input-harga" placeholder="Min" />
+                <input type="number" class="input-harga" placeholder="Max" />
               </div>
             </div>
 
             <!-- kondisi -->
-              <div class="filter-bagian">
-  <h3 class="filter-kondisi">Kondisi</h3>
-  <div class="d-flex flex-column gap-2">
-    <label class="filter-cek-kondisi">
-      <input type="checkbox" class=" form-check-input kotak-cek-kondisi">
-      <span>Baru</span>
-    </label>
-    <label class="filter-cek-kondisi">
-      <input type="checkbox" class="form-check-input kotak-cek-kondisi">
-      <span>Sekali Pakai</span>
-    </label>
-    <label class="filter-cek-kondisi">
-      <input type="checkbox" class="form-check-input kotak-cek-kondisi">
-      <span>Ada Kerusakan</span>
-    </label>
-  </div>
-</div>
-
-            <!-- produk -->
-           <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- produk 2 -->
-            <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- produk 3 -->
-            <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- produk 4 -->
-            <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- produk 5 -->
-            <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- produk 6 -->
-            <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- produk 7 -->
-            <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- produk 8 -->
-            <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- produk 9 -->
-            <div class="col">
-              <div class="produk">
-                <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar">
-                <span class="produk-kategori">Elektronik</span>
-                <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
-                <p class="produk-kondisi">Kondisi: Baik</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="produk-harga">Rp 2.500.000</span>
-                  <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi"> Depok</span>
-                </div>
+            <div class="filter-bagian">
+              <h3 class="filter-kondisi">Kondisi</h3>
+              <div class="d-flex flex-column gap-2">
+                <label class="filter-cek-kondisi">
+                  <input type="checkbox" class="form-check-input kotak-cek-kondisi" />
+                  <span>Baru</span>
+                </label>
+                <label class="filter-cek-kondisi">
+                  <input type="checkbox" class="form-check-input kotak-cek-kondisi" />
+                  <span>Sekali Pakai</span>
+                </label>
+                <label class="filter-cek-kondisi">
+                  <input type="checkbox" class="form-check-input kotak-cek-kondisi" />
+                  <span>Ada Kerusakan</span>
+                </label>
               </div>
             </div>
 
           </div>
         </div>
 
+        <!-- hp -->
+        <div class="col-md-9">
+          <div class="hasil-produk">
+            <div class="row row-cols-2 row-cols-md-3 g-4">
+
+              <!-- produk 1 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- produk 2 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- produk 3 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- produk 4 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- produk 5 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- produk 6 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- produk 7 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- produk 8 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- produk 9 -->
+              <div class="col">
+                <div class="produk">
+                  <img src="img/laptop.png" alt="Laptop Asus Vivobook 14" class="produk-gambar" />
+                  <span class="produk-kategori">Elektronik</span>
+                  <h3 class="produk-nama">Laptop Asus Vivobook 14</h3>
+                  <p class="produk-kondisi">Kondisi: Baik</p>
+                  <div class="d-flex justify-content-between align-items-center produk-bawah">
+                    <span class="produk-harga">Rp 2.500.000</span>
+                    <span class="produk-lokasi"><img src="img/lokasi.png" alt="Lokasi" /> Depok</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
       </div>
+    </main>
+
     <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>

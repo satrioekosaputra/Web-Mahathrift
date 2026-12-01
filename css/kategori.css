@@ -1,11 +1,50 @@
+
 :root {
   --biru: #0b3866;
   --putih: #ffffff;
+  --abu: #7a7a7a;
+  --hitam: #000000;
+  --kuning: #f7b648;
   --abu-garis: #d9dfe6;
-  --jarak-samping: clamp(84px, 5.8vw, 84px); /* kiri-kanan halaman */
+
+  --jarak-samping: clamp(16px, 5.8vw, 84px); /* kiri-kanan halaman */
   --jarak-bagian: clamp(48px, 9vw, 130px); /* atas-bawah antar bagian */
-  --jarak-antar: 16px; /* jarak antar kotak */
 }
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #000000;
+  max-width: 1440px; 
+  margin: 0 auto;
+  overflow-x: hidden; 
+}
+
+img {
+  max-width: 100%;
+}
+
+.navbar-mahathrift {
+  background-color: var(--biru);
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+.navbar-mahathrift .navbar-nav .nav-link {
+  color: var(--putih);
+  font-size: clamp(16px, 1.4vw, 20px);
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.navbar-mahathrift .navbar-nav .nav-link.active {
+  background-color: var(--putih);
+  color: var(--biru);
+  border-radius: 50px;
+}
+
 .kategori {
   padding: clamp(32px, 4vw, 60px) var(--jarak-samping) var(--jarak-bagian);
 }
@@ -17,7 +56,10 @@
   margin-bottom: 24px;
 }
 
-/* tombol pilih kategori */
+.baris-atas {
+  margin-bottom: clamp(24px, 3vw, 40px);
+}
+
 .chip {
   background-color: var(--putih);
   border: 1.5px solid var(--biru);
@@ -35,14 +77,12 @@
   background-color: #eef3f8;
 }
 
-/* kategori yang sedang dipilih */
 .chip-aktif,
 .chip-aktif:hover {
   background-color: var(--biru);
   color: var(--putih);
 }
 
-/* kolom cari produk & input lokasi berbentuk pill */
 .cari-produk,
 .lokasi-input {
   display: flex;
@@ -58,14 +98,13 @@
   width: 262px;
   max-width: 100%;
   height: 42px;
-  margin-left: 150px;
   border-radius: 20px;
 }
 
 .lokasi-input {
   width: 100%;
   height: 44px;
-  margin-bottom: 14px;
+  margin-bottom: 31px;
 }
 
 .cari-produk input,
@@ -74,6 +113,7 @@
   outline: none;
   background: transparent;
   width: 100%;
+  min-width: 0;
   font-family: "Poppins", sans-serif;
   font-size: 14px;
   color: var(--biru);
@@ -97,104 +137,175 @@
   font-weight: 600;
   color: var(--biru);
   margin-bottom: 12px;
-  margin-top: 56px;
+  margin-top: 24px;
 }
-.filter-lokasi {
-  font-size: 24px;
-  font-weight: 500;
-  color: var(--biru);
-  margin-bottom: 20px;
-  margin-top: 25px;
-}
-.lokasi-input {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  background-color: var(--putih);
-  border: 1.5px solid var(--biru);
-  border-radius: 13px;
-  padding: 8px 18px;
-  margin-bottom: 31px;
-}
-.lokasi-icon {
-  width: 40px;
-  height: 40px;
-  object-fit: cover;
-}
-.filter-cek {
-  font-size: 18px;
-  font-weight: 500;
-  display: flex;
-  align-items: center;
-  margin-bottom: 24px;
-  margin-left: 8px;
-}
-.kotak-cek {
-  width: 27px;
-  height: 27px;
-  border: 1.5px solid var(--biru);
-  border-radius: 5px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-right: 8px;
-}
-.filter-harga {
-  font-size: 24px;
-  font-weight: 500;
-  color: var(--biru);
-  margin-bottom: 16px;
-  margin-top: 59px;
-}
-.btn1 {
-  margin-top: 16px;
-  padding: 8px 48px 8px 48px;
-  border: 1.5px solid var(--biru);
-    border-radius: 5px;
-}
-.btn2 {
-  margin-top: 16px;
-  padding: 8px 48px 8px 48px;
-  margin-left: 20px;
-  border: 1.5px solid var(--biru);
-  border-radius: 5px;
-}
+
+.filter-lokasi,
+.filter-harga,
 .filter-kondisi {
   font-size: 24px;
   font-weight: 500;
   color: var(--biru);
   margin-bottom: 16px;
+}
+
+.filter-lokasi {
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+.filter-harga {
   margin-top: 40px;
 }
-.filter-cek-kondisi {
+
+.filter-kondisi {
+  margin-top: 40px;
+}
+
+.filter-cek {
   font-size: 18px;
   font-weight: 500;
+  color: var(--biru);
+  margin-bottom: 24px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.filter-cek-kondisi {
   display: flex;
   align-items: center;
   gap: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--biru);
   margin-bottom: 12px;
   margin-left: 8px;
   cursor: pointer;
 }
-.kotak-cek-kondisi {
-  appearance: none;
-  -webkit-appearance: none;
+
+.form-check-input.kotak-cek,
+.form-check-input.kotak-cek-kondisi {
   width: 27px;
   height: 27px;
+  margin: 0;
   flex-shrink: 0;
   border: 1.5px solid var(--biru);
   border-radius: 5px;
   background-color: var(--putih);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
   cursor: pointer;
-  margin: 0;
 }
-/* garis pemisah vertikal antara filter dan daftar produk */
+
+.form-check-input.kotak-cek:checked,
+.form-check-input.kotak-cek-kondisi:checked {
+  background-color: var(--biru);
+  background-image: none;
+  border-color: var(--biru);
+}
+
+.form-check-input.kotak-cek:focus,
+.form-check-input.kotak-cek-kondisi:focus {
+  box-shadow: none;
+}
+
+.input-harga {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  border: 1.5px solid var(--biru);
+  border-radius: 5px;
+  outline: none;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  color: var(--biru);
+}
+
 @media (min-width: 768px) {
   .kolom-filter {
     border-right: 1px solid var(--abu-garis);
     padding-right: 24px;
+    height: 100%;
+  }
+}
+
+
+.hasil-produk {
+  padding-left: clamp(0px, 4vw, 60px);
+}
+
+.hasil-produk .produk {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+}
+
+.hasil-produk .produk-gambar {
+  width: 100%;
+  height: clamp(140px, 14vw, 200px);
+  object-fit: contain;
+  padding: 8px;
+  margin-bottom: 16px;
+  border: 1.5px solid transparent;
+  border-radius: 16px;
+}
+
+.hasil-produk .produk:hover .produk-gambar {
+  border-color: var(--kuning);
+}
+
+.hasil-produk .produk-kategori {
+  display: inline-block;
+  background-color: var(--biru);
+  color: var(--putih);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 3px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.hasil-produk .produk-nama {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hasil-produk .produk-kondisi {
+  font-size: 10px;
+  margin: 0px 0 8px 0;
+}
+
+.hasil-produk .produk-bawah {
+  width: 100%;
+  margin-top: auto;
+}
+
+.hasil-produk .produk-harga {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.hasil-produk .produk-lokasi {
+  font-size: 12px;
+  color: var(--abu);
+}
+
+.hasil-produk .produk-lokasi img {
+  width: 12px;
+  height: 12px;
+}
+
+
+/* =========================================
+   layar kecil (hp)
+   ========================================= */
+@media (max-width: 767px) {
+  .hasil-produk {
+    padding-left: 0;
+  }
+
+  .kolom-filter {
+    border-bottom: 1px solid var(--hitam-garis);
+    margin-bottom: 32px;
   }
 }
