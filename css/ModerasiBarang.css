@@ -4,6 +4,8 @@
   --warna-kuning: #F7B648;
   --warna-putih: #ffffff;
   --warna-teks: #000000;
+  --warna-merah: #dc3545;
+  --warna-hijau: #198754;
   --max-width: 1440px; 
 }
 
@@ -156,11 +158,26 @@ text-align: left;
   font-size: 12px;
   color: var(--abu);
 }
-.status-produk{
+.status-produk-M{
   background-color: var(--warna-kuning);
   font-size: 10px;
   padding: 2px 4px;
   border-radius: 10px;
+}
+.status-produk-DT{
+  background-color: var(--warna-merah);
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 10px;
+  color: var(--warna-putih);
+}
+
+.status-produk-DZ{
+  background-color: var(--warna-hijau);
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 10px;
+  color: var(--warna-putih);
 }
 .produk-lokasi img {
   width: 12px;
