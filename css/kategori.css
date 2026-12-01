@@ -1,0 +1,14 @@
+--jarak-samping: clamp(84px, 5.8vw, 84px);  /* kiri-kanan halaman */
+--jarak-bagian: clamp(48px, 9vw, 130px);    /* atas-bawah antar bagian */
+--jarak-antar: 16px;         
+
+.kategori {
+  padding: clamp(32px, 4vw, 60px) 0 var(--jarak-bagian) 0;
+}
+
+.judul-halaman {
+  font-size: clamp(32px, 3.3vw, 48px);
+  font-weight: 700;
+  color: var(--biru);
+  margin-bottom: 24px;
+}

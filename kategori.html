@@ -1,43 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kategori</title>
+    <!-- font poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/style.css" />
-</head>
-  <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
-<body>
-        <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-mahathrift">
-  <div class="container-fluid px-4">
-    <a class="navbar-brand text-white fw-bold" href="#">
-      <img src="img/logo1.png" alt="Logo" height="40" class="me-2">
-      Mahathrift
-    </a>
+    <link rel="stylesheet" href="css/kategori.css" />
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-mahathrift">
+      <div class="container-fluid px-4">
+        <a class="navbar-brand text-white fw-bold" href="#">
+          <img src="img/logo1.png" alt="Logo" height="40" class="me-2" />
+          Mahathrift
+        </a>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuUtama"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-    <div class="collapse navbar-collapse" id="menuUtama">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
-        <li class="nav-item"><a class="nav-link" href="kategori.html">Kategori</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Tentang Kami</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Pusat Bantuan</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Iklan</a></li>
-      </ul>
+        <div class="collapse navbar-collapse" id="menuUtama">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kategori.html">Kategori</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Pusat Bantuan</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Iklan</a></li>
+          </ul>
 
-      <div class="d-flex align-items-center gap-3">
-        <a href="#" class="btn btn-light btn-sm">+ Jual</a>
-        <a href="#" class="text-white text-decoration-none">Masuk</a>
-        <span class="text-white">|</span>
-        <a href="#" class="text-white text-decoration-none">Daftar</a>
+          <div class="d-flex align-items-center gap-3">
+            <a href="#" class="btn btn-light btn-sm">+ Jual</a>
+            <a href="#" class="text-white text-decoration-none">Masuk</a>
+            <span class="text-white">|</span>
+            <a href="#" class="text-white text-decoration-none">Daftar</a>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</nav>
-</body>
+    </nav>
+
+    <main class="kategori">
+    <div class="isi">
+
+      <h1 class="judul-halaman">Kategori</h1>
+
+      <!-- filter -->
+      <div class="d-flex flex-wrap gap-2">
+          <button class="chip chip-aktif" type="button">Semua</button>
+          <button class="chip" type="button">Hobi</button>
+          <button class="chip" type="button">Kebersihan</button>
+          <button class="chip" type="button">Alat memasak</button>
+          <button class="chip" type="button">Perlengkapan Kuliah</button>
+          <button class="chip" type="button">Barang Gratis</button>
+        </div>
+        <!-- search kategori produk -->
+          <div class="cari-produk">
+          <img src="img/search.png" alt="Cari">
+          <input type="text" placeholder="Cari nama produk...">
+        </div>
+
+      </div>
+    <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>
