@@ -114,6 +114,7 @@
   border: 1.5px solid var(--biru);
   border-radius: 13px;
   padding: 8px 18px;
+  margin-bottom: 31px;
 }
 .lokasi-icon {
   width: 40px;
@@ -125,17 +126,34 @@
     font-weight: 500;
     display: flex;
     align-items: center;
-    gap: 10px;
     margin-bottom: 24px;
+    margin-left: 8px;
 }
 .kotak-cek {
   width: 27px;
   height: 27px;
   border: 1.5px solid var(--biru);
-  border-radius: 4px;
+  border-radius: 5px;
   display: flex;
   align-items: center;
   justify-content: center;
+  margin-right: 8px;
+}
+.filter-harga {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--biru);
+  margin-bottom: 16px;
+  margin-top: 59px;
+}
+.btn1{
+    margin-top: 16px;
+    padding: 8px 48px 8px 48px;
+}
+.btn2{
+    margin-top: 16px;
+    padding: 8px 48px 8px 48px;
+    margin-left: 20px;
 }
 /* garis pemisah vertikal antara filter dan daftar produk */
 @media (min-width: 768px) {
