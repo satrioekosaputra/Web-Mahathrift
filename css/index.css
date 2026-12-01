@@ -101,28 +101,74 @@ body {
 }
 
 .produk-card {
-  baground-color: var(--warna-putih);
-  border-radius: 20px;
-  padding: 40px;
-  height: 35%;
+  background-color: transparent;
+  border: 2px solid transparent;
+  padding: 12px;
+  height: 100%;
   display: flex;
   flex-direction: column;
-  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
 }
 
-.produk-card:hover {
-  border: 1.5px solid var(--warna-kuning);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+.produk-img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  background-color: var(--warna-putih);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1.5px solid transparent;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.produk-card:hover .produk-img {
+  border-color: var(--warna-kuning);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.produk-judul {
+  font-weight: 172px;
+  font-height: 600;
+  font-size: 14px;
+}
+
+.produk-kondisi {
+  font-size: 10px;
+  font-height: 400;
+  color: #000000;
+  margin-bottom: 8px;
+  margin-top: 2px;
+}
+.produk-harga {
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--warna-hitam);
+}
+.produk-lokasi {
+  font-size: 12px;
+  fornt-height: 500;
+  color: #7a7a7a;
+  display: flex;
+  align-items: center;
+  margin-left: 125px;
+}
+.img-fluid {
+  width: 12px;
+  height: 12px;
+  margin-right: 0px;
 }
 .badge-kategori {
   display: inline-block;
   width: fit-content;
   background-color: var(--warna-biru, #122F54);
   color: #ffffff;
-  font-size: 0.72rem;
-  font-weight: 500;
+  font-size: 10px;
+  font-height: 500;
   padding: 3px 12px;
-  border-radius: 999px;
+  border-radius: 20px;
   margin-bottom: 8px;
   margin-top: 8px;
+  margin-left: 15px;
 }
