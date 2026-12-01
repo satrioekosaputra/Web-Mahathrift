@@ -8,12 +8,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="jual.css">
 </head>
+
 <body>
     <nav class="navbar-utama">
         <a href="index.html" class="brand-kiri">
-            <img src="img/logo.png" alt="Logo Mahathrift" class="logo-navbar">
+            <img src="img/logonama.png" alt="Logo Mahathrift" class="logo-navbar">
         </a>
         
         <ul class="menu-tengah">
@@ -34,107 +36,126 @@
         </div>
     </nav>
 
-    <main class="kontainer-jual">
-        <ul class="breadcrumb">
-            <li><a href="index.html">Beranda</a></li>
-            <li><a href="#">Jual</a></li>
-            <li class="aktif-crumb">Detail Produk</li>
-        </ul>
+    <main class="container kontainer-jual">
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Jual</li>
+            </ol>
+        </nav>
 
-        <section class="seksi-upload">
-            <h2 class="judul-besar">Upload Foto</h2>
+        <section class="mb-4">
+            <h2 class="judul-besar mb-3">Upload Foto</h2>
 
-            <div class="baris-slider">
-                <button type="button" class="panah-slider">&#9664;</button>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+                <button type="button" class="panah-slider" aria-label="Sebelumnya">&#9664;</button>
 
-                <div class="grid-foto">
-                    <label class="kotak-foto kotak-utama">
-                        <input type="file" accept="image/*" hidden>
-                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#122F54" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="3" y="5" width="15" height="15" rx="2" ry="2"></rect>
-                            <circle cx="8.5" cy="10.5" r="1.5"></circle>
-                            <polyline points="18 15 14 11 5 20"></polyline>
-                            <line x1="19" y1="2" x2="19" y2="8"></line>
-                            <line x1="16" y1="5" x2="22" y2="5"></line>
-                        </svg>
-                        <span>Upload foto produk</span>
-                    </label>
+                <div class="flex-grow-1">
+                    <div class="row g-3">
+                        <div class="col-6 col-md-3">
+                            <label class="kotak-foto kotak-utama w-100">
+                                <input type="file" accept="image/*" hidden>
+                                <img src="img/ikonupload.png" alt="Upload foto produk" class="ikon-upload-img">
+                                <span>Upload foto produk</span>
+                            </label>
+                        </div>
 
-                    <label class="kotak-foto">
-                        <input type="file" accept="image/*" hidden>
-                        <span class="ikon-tambah">+</span>
-                    </label>
+                        <div class="col-6 col-md-3">
+                            <label class="kotak-foto w-100">
+                                <input type="file" accept="image/*" hidden>
+                                <span class="ikon-tambah">+</span>
+                            </label>
+                        </div>
 
-                    <label class="kotak-foto">
-                        <input type="file" accept="image/*" hidden>
-                        <span class="ikon-tambah">+</span>
-                    </label>
+                        <div class="col-6 col-md-3">
+                            <label class="kotak-foto w-100">
+                                <input type="file" accept="image/*" hidden>
+                                <span class="ikon-tambah">+</span>
+                            </label>
+                        </div>
 
-                    <label class="kotak-foto">
-                        <input type="file" accept="image/*" hidden>
-                        <span class="ikon-tambah">+</span>
-                    </label>
+                        <div class="col-6 col-md-3">
+                            <label class="kotak-foto w-100">
+                                <input type="file" accept="image/*" hidden>
+                                <span class="ikon-tambah">+</span>
+                            </label>
+                        </div>
+                    </div>
                 </div>
 
-                <button type="button" class="panah-slider">&#9654;</button>
+                <button type="button" class="panah-slider" aria-label="Berikutnya">&#9654;</button>
             </div>
 
-            <div class="indikator-bar">
+            <div class="indikator-bar mt-3">
                 <div class="bar-aktif"></div>
             </div>
         </section>
 
-        <section class="seksi-form">
-            <h3 class="subjudul-form">Berikan detail produk!</h3>
+        <section class="form">
+            <h3 class="subjudul-form mb-3">Berikan detail produk!</h3>
 
             <form action="#" method="POST">
-                <div class="grup-input">
-                    <label for="judul">Judul</label>
-                    <input type="text" id="judul" placeholder="Berikan judul produk kamu disini">
+                <div class="mb-3">
+                    <label for="judul" class="form-label label-form">Judul</label>
+                    <input type="text" id="judul" name="judul" class="form-control input-custom" placeholder="Berikan judul produk kamu disini">
                 </div>
 
-                <div class="baris-dua-kolom">
-                    <div class="grup-input">
-                        <label for="kategori">Kategori</label>
-                        <input type="text" id="kategori">
+                <div class="row g-3 g--md-5 mb-3">
+                    <div class="col-md-6">
+                        <label for="kategori" class="form-label label-form">Kategori</label>
+                        <input type="text" id="kategori" name="kategori" class="form-control input-custom">
                     </div>
-                    <div class="grup-input">
-                        <label for="kondisi">Kondisi</label>
-                        <input type="text" id="kondisi">
+                    <div class="col-md-6">
+                        <label for="kondisi" class="form-label label-form">Kondisi</label>
+                        <input type="text" id="kondisi" name="kondisi" class="form-control input-custom">
                     </div>
                 </div>
 
-                <div class="grup-input">
-                    <label>Deskripsi</label>
-                    <table class="tabel-deskripsi">
-                        <tr>
-                            <th>Merk</th>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <th>Spesifikasi</th>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <th>Durasi Pemakaian</th>
-                            <td><input type="text"></td>
-                        </tr>
-                        <tr>
-                            <th>Minus / Catatan</th>
-                            <td><input type="text"></td>
-                        </tr>
-                    </table>
+                <div class="mb-3">
+                    <label class="form-label label-form">Spesifikasi Produk</label>
+                    <div class="table-responsive">
+                        <table class="table tabel-deskripsi mb-0">
+                            <tbody>
+                                <tr>
+                                    <th>Merk</th>
+                                    <td><input type="text" name="merk" aria-label="Merk"></td>
+                                </tr>
+                                <tr>
+                                    <th>Model</th>
+                                    <td><input type="text" name="spesifikasi" aria-label="Spesifikasi"></td>
+                                </tr>
+                                <tr>
+                                    <th>Durasi Pemakaian</th>
+                                    <td><input type="text" name="durasi_pemakaian_1" aria-label="Durasi Pemakaian 1"></td>
+                                </tr>
+                                <tr>
+                                    <th>Kelengkapan</th>
+                                    <td><input type="text" name="durasi_pemakaian_2" aria-label="Durasi Pemakaian 2"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </div>
 
-                <div class="grup-input input-harga-wrap">
-                    <label for="harga">Tentukan Harga</label>
-                    <div class="kotak-harga">
+                <div class="mb-3 input-terbatas">
+                    <label for="lokasi" class="form-label label-form">Lokasi</label>
+                    <div class="kotak-input-ikon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#122F54" class="flex-shrink-0">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                        </svg>
+                        <input type="text" id="lokasi" name="lokasi" placeholder="Lokasi Barang / penjual">
+                    </div>
+                </div>
+
+                <div class="mb-4 input-terbatas">
+                    <label for="harga" class="form-label label-form">Tentukan Harga</label>
+                    <div class="kotak-input-ikon">
                         <span class="prefix-rp">Rp.</span>
-                        <input type="text" id="harga" placeholder="Berikan harga produk kamu disini">
+                        <input type="text" id="harga" name="harga" placeholder="Berikan harga produk kamu disini">
                     </div>
                 </div>
 
-                <div class="area-submit">
+                <div class="d-flex justify-content-end mt-4">
                     <button type="submit" class="tombol-upload">Upload Produk</button>
                 </div>
             </form>
