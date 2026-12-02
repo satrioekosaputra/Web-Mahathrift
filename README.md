@@ -4,7 +4,7 @@
 
 MahaThrift menjembatani mahasiswa yang ingin pindah kos atau telah lulus untuk menjual barang tidak terpakai dengan cepat, sekaligus membantu mahasiswa lain mendapatkan perlengkapan kos berkualitas dengan harga ramah di kantong.
 
----
+----
 
 ## 📖 Latar Belakang
 
