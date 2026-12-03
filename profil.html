@@ -1,186 +1,230 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profil Mahathrift</title>
+
+    <!-- Bootstrap -->
     <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/index.css">
+
+    <!-- CSS Profil -->
+    <link rel="stylesheet" href="profil.css">
 </head>
 <body>
 
-    <!-- navbar -->
- <nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <div class="container">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light profil-navbar-wrapper">
+        <div class="container profil-navbar">
 
-        <a class="navbar-brand fw-bold" href="#">
-            Mahathrift
-        </a>
+            <a class="navbar-brand fw-bold" href="#">Mahathrift</a>
 
-        <div class="navbar-nav ms-auto">
-            <a class="nav-link" href="#">Beranda</a>
-            <a class="nav-link" href="#">Kategori</a>
-            <a class="nav-link" href="#">Tentang Kami</a>
-            <a class="nav-link" href="#">Pusat Bantuan</a>
-            <a class="nav-link" href="#">Iklan</a>
+            <div class="navbar-nav profil-menu">
+                <a class="nav-link" href="#">Beranda</a>
+                <a class="nav-link" href="#">Kategori</a>
+                <a class="nav-link" href="#">Tentang Kami</a>
+                <a class="nav-link" href="#">Pusat Bantuan</a>
+                <a class="nav-link" href="#">Iklan</a>
+            </div>
+
+            <a href="#" class="btn btn-primary profil-btn-jual">Jual</a>
+            <a href="#" class="nav-link profil-nav-user">Profil</a>
+
+        </div>
+    </nav>
+
+    <!-- Konten Profil -->
+    <main class="container profil-halaman">
+
+        <!-- Breadcrumb -->
+        <div class="profil-breadcrumb">
+            <a href="#">Beranda</a> &gt; Profil
         </div>
 
-        <a href="#" class="btn btn-primary ms-3">Jual</a>
-        <a href="#" class="nav-link">Profil</a>
+        <h1 class="profil-title">Profil Saya</h1>
 
-    </div>
-</nav>
+        <!-- Kartu Profil -->
+        <section class="profil-card">
 
-   <!-- profil -->
-<main class="container">
+            <div class="profil-avatar">
+                <span>👤</span>
+                <span class="profil-tambah">+</span>
+            </div>
 
-    <!-- breadcrumb -->
-    <div class="profil-breadcrumb">
-        <a href="#">Beranda</a> &gt; Profil
-    </div>
-
-    <!-- judul -->
-    <h1 class="profil-title">Profil Saya</h1>
-
-    <section>
-        <div>
-            <div>Foto Profil</div>
-
-            <div>
+            <div class="profil-info">
                 <h3>Ayessha</h3>
                 <p>ayessha@gmail.com</p>
             </div>
 
-            <div>
-                <div>
-                    <strong>12</strong>
-                    <p>Barang Terjual</p>
+            <!-- Statistik -->
+            <div class="profil-statistik">
+
+                <div class="profil-stat">
+                    <span class="stat-icon">🛒</span>
+                    <div>
+                        <strong>12</strong>
+                        <small>Barang Terjual</small>
+                    </div>
                 </div>
 
-                <div>
-                    <strong>12</strong>
-                    <p>Barang Disimpan</p>
+                <div class="profil-stat">
+                    <span class="stat-icon">❤️</span>
+                    <div>
+                        <strong>12</strong>
+                        <small>Barang Disimpan</small>
+                    </div>
                 </div>
 
-                <div>
-                    <strong>12</strong>
-                    <p>Barang Dipasarkan</p>
+                <div class="profil-stat">
+                    <span class="stat-icon">📦</span>
+                    <div>
+                        <strong>12</strong>
+                        <small>Barang Dipasarkan</small>
+                    </div>
                 </div>
+
             </div>
-        </div>
 
-        <button>Edit Profil</button>
-    </section>
+            <button class="profil-edit">✏ Edit Profil</button>
 
-        <!-- pilihan profil -->
-        <div>
-            <a href="#">Aktivitas Terbaru</a>
+        </section>
+
+        <!-- Tab Profil -->
+        <div class="profil-tab">
+            <a href="#" class="tab-aktif">Aktivitas Terbaru</a>
             <a href="#">Produk Saya</a>
             <a href="#">Barang Favorit</a>
         </div>
 
-        <!-- aktivitas -->
-        <section>
+        <!-- Aktivitas -->
+        <section class="aktivitas-section">
+
             <h2>Aktivitas Terbaru</h2>
 
-            <div>
-                <div>Produk</div>
-
-                <div>
+            <div class="aktivitas-item">
+                <div class="aktivitas-icon">🧳</div>
+                <div class="aktivitas-info">
                     <h4>Anda mengupload produk baru!</h4>
                     <p>Baru saja</p>
                 </div>
-
-                <p>Senin, 12 Oktober 2026 - 12:00 PM</p>
+                <div class="aktivitas-waktu">
+                    <p>Senin, 12 Oktober 2026</p>
+                    <small>12:00 PM</small>
+                </div>
             </div>
 
-            <div>
-                <div>Produk</div>
-
-                <div>
+            <div class="aktivitas-item">
+                <div class="aktivitas-icon">🎒</div>
+                <div class="aktivitas-info">
                     <h4>Anda mengupload produk baru!</h4>
                     <p>Baru saja</p>
                 </div>
-
-                <p>Senin, 12 Oktober 2026 - 12:00 PM</p>
+                <div class="aktivitas-waktu">
+                    <p>Senin, 12 Oktober 2026</p>
+                    <small>12:00 PM</small>
+                </div>
             </div>
 
-            <div>
-                <div>Produk</div>
-
-                <div>
+            <div class="aktivitas-item">
+                <div class="aktivitas-icon">🖥️</div>
+                <div class="aktivitas-info">
                     <h4>Anda mengupload produk baru!</h4>
                     <p>Baru saja</p>
                 </div>
-
-                <p>Senin, 12 Oktober 2026 - 12:00 PM</p>
+                <div class="aktivitas-waktu">
+                    <p>Senin, 12 Oktober 2026</p>
+                    <small>12:00 PM</small>
+                </div>
             </div>
 
-            <div>
-                <div>Produk</div>
-
-                <div>
+            <div class="aktivitas-item">
+                <div class="aktivitas-icon">🧳</div>
+                <div class="aktivitas-info">
                     <h4>Anda mengupload produk baru!</h4>
                     <p>Baru saja</p>
                 </div>
-
-                <p>Senin, 12 Oktober 2026 - 12:00 PM</p>
+                <div class="aktivitas-waktu">
+                    <p>Senin, 12 Oktober 2026</p>
+                    <small>12:00 PM</small>
+                </div>
             </div>
 
-            <div>
-                <div>Produk</div>
-
-                <div>
+            <div class="aktivitas-item">
+                <div class="aktivitas-icon">🧳</div>
+                <div class="aktivitas-info">
                     <h4>Anda mengupload produk baru!</h4>
                     <p>Baru saja</p>
                 </div>
-
-                <p>Senin, 12 Oktober 2026 - 12:00 PM</p>
+                <div class="aktivitas-waktu">
+                    <p>Senin, 12 Oktober 2026</p>
+                    <small>12:00 PM</small>
+                </div>
             </div>
 
-            <div>
-                <div>Produk</div>
-
-                <div>
+            <div class="aktivitas-item">
+                <div class="aktivitas-icon">🧳</div>
+                <div class="aktivitas-info">
                     <h4>Anda mengupload produk baru!</h4>
                     <p>Baru saja</p>
                 </div>
-
-                <p>Senin, 12 Oktober 2026 - 12:00 PM</p>
+                <div class="aktivitas-waktu">
+                    <p>Senin, 12 Oktober 2026</p>
+                    <small>12:00 PM</small>
+                </div>
             </div>
 
-            <div>
-                <div>Produk</div>
-
-                <div>
+            <div class="aktivitas-item">
+                <div class="aktivitas-icon">🧳</div>
+                <div class="aktivitas-info">
                     <h4>Anda mengupload produk baru!</h4>
                     <p>Baru saja</p>
                 </div>
-
-                <p>Senin, 12 Oktober 2026 - 12:00 PM</p>
+                <div class="aktivitas-waktu">
+                    <p>Senin, 12 Oktober 2026</p>
+                    <small>12:00 PM</small>
+                </div>
             </div>
 
         </section>
 
     </main>
 
-    <!-- footer -->
-    <footer>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row align-items-center g-4">
 
-        <div>
-            <h3>Mahathrift</h3>
-            <p>Barang Bekas, Peluang Baru</p>
+                <div class="col-lg-4">
+                    <p class="JudulFooter">MahaThrift</p>
+                </div>
+
+                <div class="col-lg-4">
+                    <p class="Tagline">Barang Bekas, Peluang Baru</p>
+                </div>
+
+                <div class="col-lg-4" id="KontakFooter">
+                    <a href="#" class="text-decoration-none text-white">
+                        <img src="img/wa.png" alt="Logo WhatsApp MahaThrift" class="LogoFooter">
+                    </a>
+
+                    <a href="#" class="text-decoration-none text-white">
+                        <img src="img/ig.png" alt="Logo Instagram MahaThrift" class="LogoFooter">
+                    </a>
+
+                    <a href="#" class="text-decoration-none text-white">
+                        <img src="img/call.png" alt="Logo Telepon MahaThrift" class="LogoFooter">
+                    </a>
+                </div>
+
+                <hr class="Garis">
+
+                <div class="col-lg-12" id="HakCiptaF">
+                    <p class="HakCipta">© 2024 MahaThrift. All rights reserved.</p>
+                </div>
+
+            </div>
         </div>
-
-        <div>
-            <p>Barang Bekas, Peluang Baru</p>
-            <p>Media Sosial | Kontak</p>
-        </div>
-
-        <hr>
-
-        <p>© 2025 Mahathrift. Semua hak dilindungi.</p>
-
     </footer>
 
 </body>
