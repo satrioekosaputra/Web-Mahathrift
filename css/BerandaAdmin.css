@@ -59,13 +59,14 @@ text-align: left;
   margin-top: 4px;
 }
 
-.Ringkasan {
-  display: flex;
-  flex-direction: row;
-  gap: 24px;
-  margin: 32px 42px;
-  align-items: center;
+.Ringkasan .container-fluid{
+ gap:24px;
+ display: flex;
+ flex-direction:row;
+ justify-content: center;
+ margin: 40px auto;
 }
+
 .KotakR{
   background-color: var(--warna-kuning);
   width: 350px;
@@ -79,6 +80,7 @@ text-align: left;
   align-items: center;
   height: 100%;
   padding: 24px;
+  gap: 24px;
 }
 
 .IsiKotakR img {
@@ -112,4 +114,37 @@ text-align: left;
   font-weight: medium;
   margin-top: 2px;
   line-height: 1;
+}
+
+.Statistik {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  margin: 32px 42px;
+  align-items: center;
+}
+
+.KotakAktivitas{
+  margin: 42px;
+}
+.KotakA{
+  height:60px;
+  background-color: var(--warna-kuning);
+  border-radius: 10px;
+}
+
+.IsiKotakA{
+  padding: 16px;
+  padding-bottom: 10px;
+  display: flex;
+  flex-direction: row;
+  gap:24px;
+  
+}
+
+.subkotakA{
+  padding:14px;
+  width: 40px;
+  height:40px;
+  background-color: #341010;
 }
