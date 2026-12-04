@@ -63,8 +63,10 @@ text-align: left;
  gap:24px;
  display: flex;
  flex-direction:row;
+ flex-wrap: wrap;
  justify-content: center;
- margin: 40px auto;
+ margin-top: 64px;
+ margin-bottom: 50px;
 }
 
 .KotakR{
@@ -118,12 +120,27 @@ text-align: left;
 
 .Statistik {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   gap: 24px;
-  margin: 32px 42px;
-  align-items: center;
+  margin: 100px 42px;
 }
 
+.judulStatistik {
+ display: flex;
+ flex-direction: row;
+}
+.isiStatistik {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.JStatistik{
+  font-size: 35px;
+  font-weight: Bold;
+}
+.dropdown{
+  justify-content: right;
+}
 .KotakAktivitas{
   margin: 42px;
 }
