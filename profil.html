@@ -14,27 +14,51 @@
 </head>
 <body>
 
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light profil-navbar-wrapper">
-        <div class="container profil-navbar">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-maha px-4 px-lg-5">
+        <div class="container-fluid" id="IsiNav">
 
-            <a class="navbar-brand fw-bold" href="#">Mahathrift</a>
-
-            <div class="navbar-nav profil-menu">
-                <a class="nav-link" href="#">Beranda</a>
-                <a class="nav-link" href="#">Kategori</a>
-                <a class="nav-link" href="#">Tentang Kami</a>
-                <a class="nav-link" href="#">Pusat Bantuan</a>
-                <a class="nav-link" href="#">Iklan</a>
+            <div class="Logo">
+                <img src="img/logo.png" alt="LogoN">
             </div>
 
-            <a href="#" class="btn btn-primary profil-btn-jual">Jual</a>
-            <a href="#" class="nav-link profil-nav-user">Profil</a>
+            <a class="navbar-brand" href="#">MahaThrift</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMaha">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMaha">
+                <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Beranda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Kategori</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Tentang Kami</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pusat Bantuan</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Iklan</a>
+                    </li>
+
+                </ul>
+            </div>
 
         </div>
     </nav>
 
-    <!-- Konten Profil -->
+    <!-- KONTEN PROFIL -->
     <main class="container profil-halaman">
 
         <!-- Breadcrumb -->
@@ -190,7 +214,7 @@
 
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer class="footer">
         <div class="container-fluid">
             <div class="row align-items-center g-4">
@@ -226,6 +250,9 @@
             </div>
         </div>
     </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
