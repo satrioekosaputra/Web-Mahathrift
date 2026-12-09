@@ -1,4 +1,8 @@
 
+/* =========================
+   NAVBAR
+========================= */
+
 .navbar {
     width: 100%;
     padding: 12px 0;
@@ -16,7 +20,7 @@
     color: white;
 }
 
-.navbar-nav {
+.navbar .navbar-nav {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -46,10 +50,20 @@
     margin-left: 10px;
 }
 
+
+/* =========================
+   KONTEN UTAMA
+========================= */
+
 .edit-profil-main {
     min-height: 660px;
     padding-top: 55px;
 }
+
+
+/* =========================
+   BREADCRUMB
+========================= */
 
 .edit-breadcrumb {
     margin-bottom: 12px;
@@ -65,9 +79,239 @@
     color: black;
 }
 
+
+/* =========================
+   JUDUL EDIT PROFIL
+========================= */
+
 .judul-edit-profil {
     font-size: 22px;
     font-weight: bold;
     color: black;
     margin-bottom: 40px;
+}
+
+
+/* =========================
+   KONTEN FOTO DAN FORM
+========================= */
+
+.edit-profil-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.foto-profil-section {
+    width: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 95px;
+}
+
+.foto-profil {
+    width: 90px;
+    height: 90px;
+    background-color: #d9d9d9;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================
+   IKON ORANG
+========================= */
+
+.ikon-orang {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.kepala-orang {
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.badan-orang {
+    width: 38px;
+    height: 20px;
+    background-color: black;
+    border-radius: 20px 20px 0 0;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   IKON TAMBAH
+========================= */
+
+.ikon-tambah {
+    position: absolute;
+    right: 0;
+    bottom: 15px;
+    width: 25px;
+    height: 25px;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   TOMBOL UBAH FOTO
+========================= */
+
+.btn-ubah-foto {
+    margin-top: 12px;
+    background-color: #ffb638;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 9px;
+    font-size: 10px;
+}
+
+
+/* =========================
+   FORM EDIT PROFIL
+========================= */
+
+.form-edit-profil {
+    flex: 1;
+    background-color: #142f53;
+    padding: 42px 36px;
+    border-radius: 6px;
+    min-height: 628px;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   KELOMPOK INPUT
+========================= */
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 31px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    width: 100%;
+    height: 54px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 13px;
+    resize: none;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   TOMBOL FORM
+========================= */
+
+.form-edit-button {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.btn-batal,
+.btn-simpan {
+    background-color: #ffb638;
+    color: #142f53;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    margin-top: 40px;
+    background-color: #142f53;
+    color: white;
+    padding: 40px 0 20px;
+    text-align: center;
+}
+
+p.JudulFooter {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+    text-align: left;
+    padding-left: 80px;
+}
+
+p.Tagline {
+    font-size: 22px;
+    font-weight: 500;
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+#KontakFooter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.LogoFooter {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.Garis {
+    width: 90%;
+    margin: 40px auto 18px;
+    border-top: 1px solid white;
+    opacity: 1;
+}
+
+p.HakCipta {
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    color: #b9c7d9;
 }

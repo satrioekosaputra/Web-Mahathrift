@@ -1,0 +1,496 @@
+
+/* =========================
+   DASAR HALAMAN
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: white;
+    color: #142f53;
+}
+
+
+/* =========================
+   NAVBAR MAHATHRIFT
+========================= */
+
+.navbar-maha {
+    width: 100%;
+    background-color: #142f53;
+    min-height: 85px;
+}
+
+#IsiNav {
+    display: flex;
+    align-items: center;
+}
+
+.Logo img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.navbar-maha .navbar-brand {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.navbar-maha .nav-link {
+    color: white !important;
+    font-size: 15px;
+}
+
+.navbar-maha .nav-link:hover {
+    color: #f5a623 !important;
+}
+
+
+/* =========================
+   KONTEN UTAMA
+========================= */
+
+.produk-main {
+    width: 100%;
+    max-width: 1020px;
+    margin: 0 auto;
+    padding-top: 95px;
+    padding-bottom: 380px;
+}
+
+
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #142f53;
+    text-decoration: none;
+}
+
+.breadcrumb span {
+    font-size: 20px;
+}
+
+
+/* =========================
+   JUDUL HALAMAN
+========================= */
+
+.judul-halaman {
+    font-size: 34px;
+    font-weight: bold;
+    margin: 0 0 25px;
+}
+
+
+/* =========================
+   BANNER PROFIL
+========================= */
+
+.profil-card {
+    width: 100%;
+    min-height: 158px;
+    background-color: #142f53;
+    border-radius: 8px;
+    padding: 25px 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    color: white;
+}
+
+
+/* FOTO PROFIL */
+
+.profil-foto {
+    width: 110px;
+    height: 90px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.ikon-orang {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.kepala-orang {
+    width: 34px;
+    height: 34px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.badan-orang {
+    width: 65px;
+    height: 29px;
+    background-color: white;
+    border-radius: 35px 35px 0 0;
+    margin-top: 6px;
+}
+
+.ikon-tambah {
+    position: absolute;
+    right: 5px;
+    bottom: 0;
+    width: 37px;
+    height: 37px;
+    background-color: white;
+    color: #142f53;
+    border: 4px solid #142f53;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+
+/* IDENTITAS PROFIL */
+
+.profil-identitas {
+    min-width: 140px;
+}
+
+.profil-identitas h2 {
+    font-size: 27px;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.profil-identitas p {
+    font-size: 12px;
+    margin: 0;
+}
+
+
+/* STATISTIK PROFIL */
+
+.profil-statistik {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: 10px;
+}
+
+.statistik-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.ikon-statistik {
+    font-size: 25px;
+}
+
+.statistik-item strong {
+    display: block;
+    font-size: 14px;
+}
+
+.statistik-item p {
+    font-size: 9px;
+    margin: 0;
+}
+
+
+/* TOMBOL EDIT PROFIL */
+
+.btn-edit-profil {
+    margin-left: auto;
+    background-color: #f5a623;
+    color: black;
+    text-decoration: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+
+/* =========================
+   FILTER DAN PENCARIAN
+========================= */
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 52px 0 45px;
+}
+
+.filter-tabs {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.filter {
+    border: 1px solid #142f53;
+    border-radius: 15px;
+    padding: 6px 9px;
+    color: #142f53;
+    background-color: white;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.filter.active {
+    background-color: #142f53;
+    color: white;
+}
+
+
+/* KOTAK PENCARIAN */
+
+.search-box {
+    width: 190px;
+    height: 29px;
+    border: 1px solid #142f53;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 10px;
+}
+
+.search-box span {
+    font-size: 18px;
+    color: #555;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 10px;
+    background: transparent;
+}
+
+
+/* =========================
+   DAFTAR PRODUK
+========================= */
+
+.produk-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.produk-card {
+    display: block;
+    color: black;
+    text-decoration: none;
+}
+
+
+/* GAMBAR PRODUK */
+
+.produk-gambar {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.produk-gambar svg {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* IKON FAVORIT */
+
+.ikon-favorit {
+    position: absolute;
+    top: 5px;
+    right: 12px;
+    color: #f05268;
+    font-size: 26px;
+    line-height: 1;
+    z-index: 1;
+}
+
+
+/* INFORMASI PRODUK */
+
+.produk-info {
+    padding-top: 8px;
+    position: relative;
+}
+
+.kategori-produk {
+    display: block;
+    width: fit-content;
+    background-color: #142f53;
+    color: white;
+    border-radius: 10px;
+    padding: 3px 9px;
+    font-size: 6px;
+    margin: 0 auto 5px;
+    white-space: nowrap;
+}
+
+.produk-info h3 {
+    font-size: 10px;
+    font-weight: 600;
+    margin: 0 0 3px;
+    color: black;
+}
+
+.produk-info p {
+    font-size: 8px;
+    margin: 0 0 3px;
+}
+
+.produk-info strong {
+    display: block;
+    font-size: 9px;
+    color: black;
+}
+
+
+/* LOKASI PRODUK */
+
+.lokasi-produk {
+    display: block;
+    text-align: right;
+    font-size: 8px;
+    color: black;
+    margin-top: 7px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    margin-top: 40px;
+    background-color: #142f53;
+    color: white;
+    padding: 40px 0 20px;
+    text-align: center;
+}
+
+p.JudulFooter {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+    text-align: left;
+    padding-left: 80px;
+}
+
+p.Tagline {
+    font-size: 22px;
+    font-weight: 500;
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+#KontakFooter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.LogoFooter {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.Garis {
+    width: 90%;
+    margin: 40px auto 18px;
+    border-top: 1px solid white;
+    opacity: 1;
+}
+
+p.HakCipta {
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    color: #b9c7d9;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .produk-main {
+        padding: 50px 25px 200px;
+    }
+
+    .profil-card {
+        flex-wrap: wrap;
+    }
+
+    .profil-statistik {
+        flex-wrap: wrap;
+    }
+
+    .produk-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .produk-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer .JudulFooter {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .footer .Tagline {
+        font-size: 16px;
+    }
+}
