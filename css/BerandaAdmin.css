@@ -282,8 +282,25 @@ font-size: 36px;
   margin: 0px;
 }
 
+.Keterangan{
+  margin-left: auto;
+ font-size: 18px;
+ font-weight: 700;
+}
 
+.Keterangan p {
+  margin-bottom: 0;
+ 
+}
 
+ .statusP{
+  background-color: var(--warna-hijau);
+  font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  color: var(--warna-putih);
+  margin-left: 16px;
+}
 .status-produk-DZ{
   background-color: var(--warna-hijau);
   font-size: 14px;
@@ -291,6 +308,14 @@ font-size: 36px;
   border-radius: 12px;
   color: var(--warna-putih);
   margin-left: auto;
+}
+.statusS
+{
+  background-color: var(--warna-kuning);
+ font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin-left: 16px;
 }
 
 .status-produk-M{
@@ -300,6 +325,16 @@ font-size: 36px;
   border-radius: 10px;
   margin-left: auto;
 }
+
+.statusM{
+  background-color: var(--warna-merah);
+ font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: var(--warna-putih);
+  margin-left:16px;
+}
+
 .status-produk-DT{
   background-color: var(--warna-merah);
  font-size: 14px;
