@@ -8,33 +8,35 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="jual.css">
 </head>
 
 <body>
-    <nav class="navbar-utama">
-        <a href="index.html" class="brand-kiri">
-            <img src="img/logonama.png" alt="Logo Mahathrift" class="logo-navbar">
-        </a>
-        
-        <ul class="menu-tengah">
-            <li><a href="index.html" class="aktif">Beranda</a></li>
-            <li><a href="kategori.html">Kategori</a></li>
-            <li><a href="tentangkami.html">Tentang Kami</a></li>
-            <li><a href="pusatbantuan.html">Pusat Bantuan</a></li>
-            <li><a href="iklan.html">Iklan</a></li>
-        </ul>
-
-        <div class="area-kanan">
-            <a href="#" class="tombol-jual">+ Jual</a>
-            <div class="grup-akun">
-                <a href="#">Masuk</a>
-                <span>|</span>
-                <a href="#">Daftar</a>
+   <div class="frame-1440">
+      <nav class="navbar navbar-expand-lg navbar-dark navbar-maha px-4 px-lg-5">
+        <div class="container-fluid" id="IsiNav">
+          <div class="Logo">
+            <img src="img/logo.png" alt="LogoN">
+          </div>
+          <a class="navbar-brand" href="#">MahaThrift</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMaha">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navMaha">
+            <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+              <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Kategori</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Pusat Bantuan</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Iklan</a></li>
+            </ul>
+            <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0 ms-lg-3">
+              <a href="#" class="btn btn-jual">+ jual</a>
+              <span class="text-white small">Masuk | Daftar</span>
             </div>
+          </div>
         </div>
-    </nav>
+      </nav> 
 
     <main class="container kontainer-jual">
         <nav aria-label="breadcrumb" class="mb-4">
@@ -55,7 +57,7 @@
                         <div class="col-6 col-md-3">
                             <label class="kotak-foto kotak-utama w-100">
                                 <input type="file" accept="image/*" hidden>
-                                <img src="img/ikonupload.png" alt="Upload foto produk" class="ikon-upload-img">
+                                <img src="img/TambahProduk.png" alt="Upload foto produk" class="ikon-upload-img">
                                 <span>Upload foto produk</span>
                             </label>
                         </div>
@@ -164,31 +166,31 @@
 
     <footer class="footer">
         <div class="container-fluid">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-4">
-                    <p class="JudulFooter">MahaThrift</p>
-                </div>
-                <div class="col-lg-4">
-                    <p class="Tagline">Barang Bekas, Peluang Baru</p>
-                </div>
-                <div class="col-lg-4" id="KontakFooter">
-                    <a href="#" class="text-decoration-none text-white">
-                        <img src="img/wa.png" alt="Logo MahaThrift" class="LogoFooter">
-                    </a>
-                    <a href="#" class="text-decoration-none text-white">
-                        <img src="img/ig.png" alt="Logo MahaThrift" class="LogoFooter">
-                    </a>
-                    <a href="#" class="text-decoration-none text-white">
-                        <img src="img/call.png" alt="Logo MahaThrift" class="LogoFooter">
-                    </a>
-                </div>
-                <hr class="Garis">
-                <div class="col-lg-12" id="HakCiptaF">
-                    <p class="HakCipta">© 2024 MahaThrift. All rights reserved.</p>
-                </div>
+          <div class="row align-items-center g-4">
+            <div class="col-lg-4">
+              <p class="JudulFooter">MahaThrift</p>
             </div>
+             <div class="col-lg-4">
+              <p class="Tagline">Barang Bekas, Peluang Baru</p>
+            </div>
+            <div class="col-lg-4" id="KontakFooter">
+              <a href="#" class="text-decoration-none text-white">
+                <img src="img/wa.png" alt="Logo MahaThrift" class="LogoFooter">
+              </a>
+              <a href="#" class="text-decoration-none text-white">
+                <img src="img/ig.png" alt="Logo MahaThrift" class="LogoFooter">
+              </a>
+              <a href="#" class="text-decoration-none text-white">
+                <img src="img/call.png" alt="Logo MahaThrift" class="LogoFooter">
+              </a>
+            </div>
+            <hr class="Garis"></hr>
+            <div class="col-lg-12" id="HakCiptaF">
+              <p class="HakCipta">© 2024 MahaThrift. All rights reserved.</p>
+            </div>
+          </div>
         </div>
-    </footer>
+      </footer>
 
 </body>
 

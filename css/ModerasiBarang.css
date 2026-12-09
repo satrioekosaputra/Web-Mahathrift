@@ -34,11 +34,7 @@ body {
 }
 
 
-.btn-jual {
-  background-color: var(--warna-kuning);
-  color: var(--warna-teks);
-  font-weight: 600;
-}
+
 
 .hero {
  margin-top: 50px;
@@ -89,7 +85,7 @@ text-align: left;
   margin-bottom: 8px 
 }
 
-.nav-link.active:hover {
+.nav-pills .nav-link.active:hover {
   background-color:color-mix(var(--warna-biru), 50% transparent);
   border: 2px solid color-mix(var(--warna-biru), 50% transparent);
   color: color-mix(var(--warna-putih), 50% transparent);
@@ -100,7 +96,7 @@ text-align: left;
   margin-right: 8px;
 }
 
-.nav-link:hover {
+.nav-pills .nav-link:hover {
   background-color: var(--warna-biru);
   color: var(--warna-putih);
   font-weight:semibold;
@@ -141,11 +137,11 @@ text-align: left;
 }
 .produk-kategori {
   display: inline-block;
-  background-color: var(--biru);
-  color: var(--putih);
+  background-color: var(--warna-biru);
+  color: var(--warna-putih);
   font-size: 10px;
   font-weight: 500;
-  padding: 3px;
+  padding: 2px 6px;
   border-radius: 20px;
   margin-bottom: 8px;
 }

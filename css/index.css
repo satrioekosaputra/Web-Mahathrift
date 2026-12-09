@@ -1,6 +1,6 @@
---jarak-samping: clamp(84px, 5.8vw, 84px);  /* kiri-kanan halaman */
---jarak-bagian: clamp(48px, 9vw, 130px);    /* atas-bawah antar bagian */
---jarak-antar: 16px;                        /* jarak antar kotak */
+/*--jarak-samping: clamp(84px, 5.8vw, 84px);  /* kiri-kanan halaman */
+/*--jarak-bagian: clamp(48px, 9vw, 130px);    /* atas-bawah antar bagian */
+/*--jarak-antar: 16px;                        /* jarak antar kotak */
 
 :root {
   --biru: #122F54;
@@ -18,46 +18,31 @@ body {
 }
 
 
-/* navbar */
-.navbar-maha {
-  background-color: var(--biru);
-  height: 116px;
+.frame-1440 {
+  max-width: 1440px;
+  margin-inline: auto;
 }
 
-.navbar-logo {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  font-size: 36px;
+.navbar-maha {
+  background-color: #122F54;
+  color: #FFFFFF;
+  padding-block: 14px;
+}
+.Logo img {
+   height: 40px; width: auto; 
+   padding-right: 16px;
+  }
+.navbar-brand{
+  font-weight: 700;
+
+}
+
+
+.btn-jual {
+  background-color: #f7b648;
+  color:#000000;
   font-weight: 600;
 }
-
-.navbar-logo img {
-  height: 66px;
-}
-
-.navbar-maha .navbar-nav .menu-link {
-  color: var(--putih);
-  font-size: 24px;
-}
-
-.navbar-maha .navbar-nav .menu-aktif {
-  font-weight: 700;
-  text-decoration: underline;
-}
-
-.tombol-jual {
-  background-color: var(--putih);
-  color: var(--biru);
-  font-weight: 500;
-}
-
-.login {
-  color: var(--putih);
-  font-size: 16px;
-}
-
-
 /* hero */
 .hero {
   padding: 80px 0 60px 0;
@@ -176,6 +161,12 @@ body {
   margin-top: 40px;
 }
 
+.Produk {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-start;
+}
 .produk-gambar {
   width: 100%;
   height: 170px;
@@ -185,19 +176,18 @@ body {
   border: 1.5px solid transparent;
   margin-bottom: 12px;
 }
-
-/* saat kartu di-hover, gambar dapat garis kuning */
-.produk:hover .produk-gambar {
-  border-color: var(--kuning);
+.TeksProduk{
+  padding-left: 8px;
+  padding-bottom: 8px;
+  padding-right: 8px;
 }
-
-.produk-kategori {
+.produk-kategori{
   display: inline-block;
   background-color: var(--biru);
   color: var(--putih);
   font-size: 10px;
   font-weight: 500;
-  padding: 3px 12px;
+  padding: 2px 6px;
   border-radius: 20px;
   margin-bottom: 8px;
 }
@@ -227,7 +217,17 @@ body {
   height: 12px;
 }
 
-
+.produk{
+  background-color: var(--putih);
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  box-shadow: color-mix(var(--putih), 50% transparent) 0px 2px 5px;
+  transition: box-shadow 0.3s ease;
+}
+.produk:hover {
+  box-shadow: color-mix(var(--kuning), 70% transparent) 0px 2px 10px;
+  transform: translateY(-2px);
+}
 
 /* hp */
 @media (max-width: 767px) {

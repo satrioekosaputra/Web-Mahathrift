@@ -18,38 +18,32 @@ a {
 }
 
 /* NAVBAR MAHATHRIFT */
+.frame-1440 {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
 .navbar-maha {
-    width: 100%;
-    background-color: #142f53;
-    min-height: 85px;
+  background-color: #122F54;
+  color: #FFFFFF;
+  padding-block: 14px;
 }
-
-#IsiNav {
-    display: flex;
-    align-items: center;
-}
-
 .Logo img {
-    width: 35px;
-    height: 35px;
-    object-fit: contain;
+   height: 40px; width: auto; 
+   padding-right: 16px;
+  }
+.navbar-brand{
+  font-weight: 700;
+
 }
 
-.navbar-maha .navbar-brand {
-    color: white;
-    font-size: 23px;
-    font-weight: bold;
-    margin-left: 8px;
+
+.btn-jual {
+  background-color: #f7b648;
+  color:#000000;
+  font-weight: 600;
 }
 
-.navbar-maha .nav-link {
-    color: white !important;
-    font-size: 15px;
-}
-
-.navbar-maha .nav-link:hover {
-    color: #f5a623 !important;
-}
 
 /* HALAMAN PROFIL */
 .profil-halaman {
