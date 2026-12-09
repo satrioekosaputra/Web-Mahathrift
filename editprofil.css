@@ -1,53 +1,39 @@
 
 /* =========================
-   NAVBAR
+   NAVBAR MAHATHRIFT
 ========================= */
 
-.navbar {
+.navbar-maha {
     width: 100%;
-    padding: 12px 0;
-    background-color: #142f53 !important;
+    background-color: #142f53;
+    min-height: 85px;
 }
 
-.profil-navbar {
+#IsiNav {
     display: flex;
     align-items: center;
 }
 
-.navbar .navbar-brand {
-    font-size: 16px;
-    font-weight: bold;
+.Logo img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.navbar-maha .navbar-brand {
     color: white;
+    font-size: 23px;
+    font-weight: bold;
+    margin-left: 8px;
 }
 
-.navbar .navbar-nav {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 15px;
-}
-
-.navbar .nav-link {
-    font-size: 12px;
+.navbar-maha .nav-link {
     color: white !important;
+    font-size: 15px;
 }
 
-.navbar .nav-link:hover {
+.navbar-maha .nav-link:hover {
     color: #f5a623 !important;
-}
-
-.profil-btn-jual {
-    margin-left: 20px;
-    padding: 5px 12px;
-    background-color: white !important;
-    color: #142f53 !important;
-    border: none;
-    border-radius: 4px;
-    font-size: 11px;
-}
-
-.profil-nav-user {
-    margin-left: 10px;
 }
 
 

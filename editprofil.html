@@ -12,31 +12,59 @@
 
 <body>
 
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light">
-        <div class="container profil-navbar">
-            <a class="navbar-brand fw-bold" href="#">Mahathrift</a>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-maha px-4 px-lg-5">
+        <div class="container-fluid" id="IsiNav">
 
-            <div class="navbar-nav ms-auto">
-                <a class="nav-link" href="#">Beranda</a>
-                <a class="nav-link" href="#">Kategori</a>
-                <a class="nav-link" href="#">Tentang Kami</a>
-                <a class="nav-link" href="#">Pusat Bantuan</a>
-                <a class="nav-link" href="#">Iklan</a>
+            <div class="Logo">
+                <img src="img/logo.png" alt="LogoN">
             </div>
 
-            <a href="#" class="btn btn-primary profil-btn-jual">Jual</a>
-            <a href="profil.html" class="nav-link profil-nav-user">Profil</a>
+            <a class="navbar-brand" href="#">MahaThrift</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMaha">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMaha">
+                <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Beranda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Kategori</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Tentang Kami</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pusat Bantuan</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Iklan</a>
+                    </li>
+
+                </ul>
+            </div>
+
         </div>
     </nav>
 
-    <!-- Konten Utama -->
+
+    <!-- KONTEN UTAMA -->
     <main class="edit-profil-main">
         <div class="container">
 
-            <!-- Breadcrumb -->
+            <!-- BREADCRUMB -->
             <nav aria-label="breadcrumb">
                 <ol class="breadcrumb edit-breadcrumb">
+
                     <li class="breadcrumb-item">
                         <a href="#">Beranda</a>
                     </li>
@@ -48,16 +76,19 @@
                     <li class="breadcrumb-item active" aria-current="page">
                         Edit Profil
                     </li>
+
                 </ol>
             </nav>
 
-            <!-- Judul -->
+
+            <!-- JUDUL -->
             <h1 class="judul-edit-profil">Edit Profil</h1>
 
-            <!-- Konten Edit Profil -->
+
+            <!-- KONTEN EDIT PROFIL -->
             <div class="edit-profil-content">
 
-                <!-- Bagian Foto Profil -->
+                <!-- FOTO PROFIL -->
                 <div class="foto-profil-section">
 
                     <div class="foto-profil">
@@ -75,7 +106,8 @@
 
                 </div>
 
-                <!-- Bagian Form Data Profil -->
+
+                <!-- FORM DATA PROFIL -->
                 <div class="form-edit-profil">
 
                     <div class="form-group">
@@ -120,7 +152,8 @@
         </div>
     </main>
 
-    <!-- Footer -->
+
+    <!-- FOOTER -->
     <footer class="footer">
         <div class="container-fluid">
 
@@ -135,6 +168,7 @@
                 </div>
 
                 <div class="col-lg-4" id="KontakFooter">
+
                     <a href="#" class="text-decoration-none">
                         <img src="img/wa.png" alt="WhatsApp" class="LogoFooter">
                     </a>
@@ -146,6 +180,7 @@
                     <a href="#" class="text-decoration-none">
                         <img src="img/call.png" alt="Telepon" class="LogoFooter">
                     </a>
+
                 </div>
 
                 <hr class="Garis">
@@ -159,6 +194,9 @@
             </div>
         </div>
     </footer>
+
+
+    <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
