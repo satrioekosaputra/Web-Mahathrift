@@ -8,19 +8,22 @@
     <link rel="stylesheet" href="css/PusatBantuanPasangIklan.css">
   </head>
   <body>
-    <div class="frame-1440">
+   <div class="frame-1440">
       <nav class="navbar navbar-expand-lg navbar-dark navbar-maha px-4 px-lg-5">
-        <div class="container-fluid">
+        <div class="container-fluid" id="IsiNav">
+          <div class="Logo">
+            <img src="img/logo.png" alt="LogoN">
+          </div>
           <a class="navbar-brand" href="#">MahaThrift</a>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMaha">
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse" id="navMaha">
             <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
-              <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Kategori</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Pusat Bantuan</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Iklan</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+              <li class="nav-item"><a class="nav-link" href="kategori.html">Kategori</a></li>
+              <li class="nav-item"><a class="nav-link" href="PusatBantuanAkunKeamanan.html">Pusat Bantuan</a></li>
+              <li class="nav-item"><a class="nav-link" href="Iklan.html">Iklan</a></li>
             </ul>
             <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0 ms-lg-3">
               <a href="#" class="btn btn-jual">+ jual</a>
@@ -28,7 +31,6 @@
             </div>
           </div>
         </div>
-        </div> 
       </nav> 
 
       <section class="hero">
@@ -38,8 +40,8 @@
                 <p class="heroSubJudul">Sampaikan ke kami! Tim MahaThrift siap membantu segala pertanyaan dan kendala yang kamu alami.
                 </p>
         </div>
-        <div class="col-lg-6">
-            <img src="img/PusatBantuan.png" alt="Pusat Bantuan">
+        <div class="col-lg-6 d-flex">
+            <img src="img/PusatBantuan.png" alt="Pusat Bantuan" class="ms-auto">
         </div>
         </div>
     </div>
@@ -102,43 +104,50 @@
       <section class="ContohPertanyaan">
        <div class="accordion" id="TopikPertanyaan">
 
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
-        Cara menjaga Akun Mahathrift agar tetap aman dan terlindungi?
-      </button>
-    </h2>
-    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#TopikPertanyaan">
-      <div class="accordion-body">
-        aaaaa
-      </div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
-       Cara melaporkan aktivitas mencurigakan atau pelanggaran keamanan di platform Mahathrift?
-      </button>
-    </h2>
-    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#TopikPertanyaan">
-      <div class="accordion-body">
-        Isi jawaban di sini...
-      </div>
-    </div>
-  </div>
    <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
-       Cara menambah bio dan foto profil di akun Mahathrift agar lebih menarik dan informatif?
-      </button>
-    </h2>
-    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#TopikPertanyaan">
-      <div class="accordion-body">
-        Isi jawaban di sini...
-      </div>
-    </div>
-  </div>
-</div>    
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+              Cara menjaga Akun MahaThrift agar tetap aman dan terlindungi?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#TopikPertanyaan">
+            <div class="accordion-body">
+               <ul class="mb-0">
+                <li>Gunakan kata sandi yang kuat dan unik (kombinasi huruf besar/kecil, angka, atau simbol) serta jangan samakan dengan akun lain.</li>
+                <li>Jangan pernah membagikan password, kode verifikasi/OTP, atau data pribadi sensitif kepada siapa pun, termasuk pihak yang mengaku admin.</li>
+                <li>Pastikan kamu selalu login lewat tautan/halaman resmi MahaThrift dan segera logout jika memakai perangkat bersama atau umum.</li>
+                <li>Perbarui informasi kontak akun secara berkala agar notifikasi keamanan mudah diterima.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+             Cara melaporkan aktivitas mencurigakan atau pelanggaran keamanan di platform MahaThrift?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#TopikPertanyaan">
+            <div class="accordion-body">
+             Siapkan bukti pendukung (seperti tangkapan layar atau ID akun/produk terkait), lalu kirimkan detail laporan melalui menu Pusat Bantuan atau tombol Laporkan pada akun/produk tersebut agar dapat segera ditinjau tim MahaThrift.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+              Cara menambah bio dan foto profil di akun MahaThrift agar lebih menarik dan informatif?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#TopikPertanyaan">
+            <div class="accordion-body">
+             Masuk ke halaman Profil, pilih Edit Profil, lalu unggah foto profil yang jelas serta tulis bio singkat yang informatif sebelum menekan tombol Simpan.
+            </div>
+          </div>
+        </div>
+        </div>
+
       </section>
 
        <footer class="footer">

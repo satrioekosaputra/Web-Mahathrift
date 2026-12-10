@@ -27,22 +27,30 @@ img {
   max-width: 100%;
 }
 
-.navbar-mahathrift {
-  background-color: var(--biru);
-  padding-top: 14px;
-  padding-bottom: 14px;
-}
-.navbar-mahathrift .navbar-nav .nav-link {
-  color: var(--putih);
-  font-size: clamp(16px, 1.4vw, 20px);
-  padding-left: 16px;
-  padding-right: 16px;
+.frame-1440 {
+  max-width: 1440px;
+  margin-inline: auto;
 }
 
-.navbar-mahathrift .navbar-nav .nav-link.active {
-  background-color: var(--putih);
-  color: var(--biru);
-  border-radius: 50px;
+.navbar-maha {
+  background-color: #122F54;
+  color: #FFFFFF;
+  padding-block: 14px;
+}
+.Logo img {
+   height: 40px; width: auto; 
+   padding-right: 16px;
+  }
+.navbar-brand{
+  font-weight: 700;
+
+}
+
+
+.btn-jual {
+  background-color: #f7b648;
+  color:#000000;
+  font-weight: 600;
 }
 
 .kategori {

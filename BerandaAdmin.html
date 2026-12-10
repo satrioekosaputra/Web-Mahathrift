@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/BerandaAdmin.css">
 </head>
 <body>
-      
+      <div class="frame-1440">
       <nav class="navbar navbar-expand-lg navbar-dark navbar-maha px-4 px-lg-5">
         <div class="container-fluid" id="IsiNav">
           <div class="Logo">
@@ -20,14 +20,14 @@
           </button>
           <div class="collapse navbar-collapse" id="navMaha">
             <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
-              <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Moderasi Barang</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Pusat Bantuan</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Iklan</a></li>
+             <li class="nav-item"><a class="nav-link" href="BerandaAdmin.html">Beranda</a></li>
+              <li class="nav-item"><a class="nav-link" href="ModerasiBarang.html">Moderasi Barang</a></li>
+              <li class="nav-item"><a class="nav-link" href="KelolaData.html">Kelola Data</a></li>
+              <li class="nav-item"><a class="nav-link" href="laporanuser.html">Laporan Pengguna</a></li>
             </ul>
-            </div>
           </div>
-          </div>
+        </div>
+       </div>
       </nav> 
       
       <section class="hero">
@@ -39,7 +39,7 @@
         <div class="container-fluid">
         <div class="KotakR">
           <div class="IsiKotakR">
-            <img src="img/logo.png" alt="Moderasi Barang">
+            <img src="img/Menunggu.png" alt="Moderasi Barang">
             <div class="TeksKotakR">
               <p class="JudulKotakR">Barang Menunggu</p>
               <p class="Angka">10</p>
@@ -49,20 +49,9 @@
         </div>
           <div class="KotakR">
           <div class="IsiKotakR">
-            <img src="img/logo.png" alt="Moderasi Barang">
+            <img src="img/Disetujui.png" alt="Moderasi Barang">
             <div class="TeksKotakR">
-              <p class="JudulKotakR">Barang Menunggu</p>
-              <p class="Angka">10</p>
-              <p class="SubJudulKotakR">Lebih banyak dari kemarin</p>
-          </div>
-        </div>
-        </div>
-
-          <div class="KotakR">
-          <div class="IsiKotakR">
-            <img src="img/logo.png" alt="Moderasi Barang">
-            <div class="TeksKotakR">
-              <p class="JudulKotakR">Barang Menunggu</p>
+              <p class="JudulKotakR">Barang Disetujui</p>
               <p class="Angka">10</p>
               <p class="SubJudulKotakR">Lebih banyak dari kemarin</p>
           </div>
@@ -71,9 +60,20 @@
 
           <div class="KotakR">
           <div class="IsiKotakR">
-            <img src="img/logo.png" alt="Moderasi Barang">
+            <img src="img/Transaksi.png" alt="Moderasi Barang">
             <div class="TeksKotakR">
-              <p class="JudulKotakR">Barang Menunggu</p>
+              <p class="JudulKotakR">Total Transaksi</p>
+              <p class="Angka">10</p>
+              <p class="SubJudulKotakR">Lebih banyak dari kemarin</p>
+          </div>
+        </div>
+        </div>
+
+          <div class="KotakR">
+          <div class="IsiKotakR">
+            <img src="img/Laporan.png" alt="Moderasi Barang">
+            <div class="TeksKotakR">
+              <p class="JudulKotakR">Laporan Masuk</p>
               <p class="Angka">10</p>
               <p class="SubJudulKotakR">Lebih banyak dari kemarin</p>
           </div>
@@ -86,8 +86,8 @@
       <section class="Statistik">
        <div class= "judulStatistik">
         <div class="TeksStatistik">
-          <p class="JStatistik">Statistik</p>
-          <p class="heroSubJudul">Berikut adalah statistik dari pengguna dan barang di MahaThrift</p>
+          <h2 class="JStatistik">Statistik Website</h2>
+          <p class="SubJStatistik">Berikut adalah statistik dari pengguna dan barang di MahaThrift</p>
         </div>
         <div class="dropdown">
           <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -106,26 +106,93 @@
      </div>
       </section>
 
-      <section class="KotakAktivitas">
+      <section class="Aktivitas">
+        
+        <div class="SubNavigasi">
+        <ul class="nav nav-pills">
+          <li class="nav-item" id="subnav">
+          <a class="nav-link active" href="BerandaAdmin.html">Aktivitas Terbaru</a>
+        </li>
+        <li class="nav-item" id="subnav">
+          <a class="nav-link " href="BerandaAdminPeforma.html">Peforma Website</a>
+        </li>
+    </ul>
+  </div>
+
+  <div class="SubJAktivitas">
+    <h2 class="JAktivitas">Aktivitas Terbaru</h2>
+  </div>
+
+    <div class="KotakAktivitas">
         <div class="container-fluid">
-          <div class="KotakA">
-            <div class="IsiKotakA">
-              <div class="subkotakA">
-              </div>
-              <div class="TeksKotakA">
-                <p class="Aktivitas"> Lorem ipsum dolor si amet</p>
-              </div>
-            </div>
-          </div>
            <div class="KotakA">
             <div class="IsiKotakA">
               <div class="subkotakA">
+               <img src="img/laptop.png" alt="laptop">
               </div>
               <div class="TeksKotakA">
-                <p class="Aktivitas"> Lorem ipsum dolor si amet</p>
+                <p class="TeksAktivitas">Pesanan Baru masuk</p>
+                <p class="SubTeksAktivitas">Pesanan baru dari pengguna dengan ID 12345</p>
               </div>
+               <span class="status-produk-DZ">Disetujui</span>
             </div>
           </div>
+
+          <div class="KotakA">
+          <div class="IsiKotakA">
+            <div class="subkotakA">
+              <img src="img/laptop.png" alt="laptop">
+            </div>
+            <div class="TeksKotakA">
+              <p class="TeksAktivitas">Pesanan Baru masuk</p>
+              <p class="SubTeksAktivitas">Pesanan baru dari pengguna dengan ID 12345</p>
+            </div>
+            <span class="status-produk-DZ">Disetujui</span>
+          </div>
+        </div>
+
+        <div class="KotakA">
+          <div class="IsiKotakA">
+            <div class="subkotakA">
+              <img src="img/laptop.png" alt="laptop">
+            </div>
+            <div class="TeksKotakA">
+              <p class="TeksAktivitas">Pesanan Baru masuk</p>
+              <p class="SubTeksAktivitas">Pesanan baru dari pengguna dengan ID 12345</p>
+            </div>
+            <span class="status-produk-DT">Ditolak</span>
+          </div>
+        </div>
+
+        <div class="KotakA">
+          <div class="IsiKotakA">
+            <div class="subkotakA">
+              <img src="img/laptop.png" alt="laptop">
+            </div>
+            <div class="TeksKotakA">
+              <p class="TeksAktivitas">Pesanan Baru masuk</p>
+              <p class="SubTeksAktivitas">Pesanan baru dari pengguna dengan ID 12345</p>
+            </div>
+            <span class="status-produk-DZ">Disetujui</span>
+          </div>
+        </div>
+        <div class="KotakA">
+          <div class="IsiKotakA">
+            <div class="subkotakA">
+              <img src="img/laptop.png" alt="laptop">
+            </div>
+            <div class="TeksKotakA">
+              <p class="TeksAktivitas">Pesanan Baru masuk</p>
+              <p class="SubTeksAktivitas">Pesanan baru dari pengguna dengan ID 12345</p>
+            </div>
+            <span class="status-produk-M">Menunggu</span>
+          </div>
+        </div>
+
+
+     
+
+
         </div>
       </section>
 

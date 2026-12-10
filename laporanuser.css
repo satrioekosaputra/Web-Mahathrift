@@ -17,79 +17,21 @@ body {
   margin: 0;
 }
 
-.navbar-utama {
-  background-color: var(--warna-biru);
+.navbar-maha {
+  background-color: #122F54;
   color: var(--warna-putih);
-  min-height: 80px;
-  padding: 10px 40px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 14px;
+  padding-block: 14px;
+}
+.Logo img {
+   height: 40px; width: auto; 
+   padding-right: 16px;
+  }
+.navbar-brand{
+  font-weight: 700;
+
 }
 
-.brand-kiri {
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-}
 
-.logo-navbar {
-  width: 125px;
-  height: 48px;
-  object-fit: contain;
-  object-position: left center;
-}
-
-.menu-tengah {
-  list-style: none;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 24px;
-  margin: 0;
-  padding: 0;
-}
-
-.menu-tengah a {
-  text-decoration: none;
-  color: var(--warna-putih);
-  font-size: 15px;
-  font-weight: 400;
-}
-
-.menu-tengah a:hover {
-  color: var(--warna-kuning);
-}
-
-.menu-tengah a.aktif {
-  background-color: var(--warna-putih);
-  color: var(--warna-biru);
-  font-weight: 600;
-  padding: 5px 18px;
-  border-radius: 20px;
-}
-
-.area-kanan {
-  display: flex;
-  align-items: center;
-}
-
-.ikon-profil {
-  width: 42px;
-  height: 42px;
-  background-color: var(--warna-putih);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-}
-
-.ikon-profil:hover {
-  background-color: var(--warna-kuning);
-}
 
 .kontainer-laporan {
   max-width: 1020px;

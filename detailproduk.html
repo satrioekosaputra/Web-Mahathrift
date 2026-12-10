@@ -1,178 +1,185 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Detail Produk - MahaThrift</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/detailproduk.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Produk - MahaThrift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/detailproduk.css">
 </head>
+
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-utama">
-        <div class="container-fluid px-0">
-            <a class="navbar-brand brand-kiri d-flex align-items-center" href="index.html">
-                <img src="img/logo.png" alt="Logo Mahathrift" class="logo-navbar">
-                <span>Mahatrift</span>
-            </a>
+  <nav class="navbar navbar-expand-lg navbar-utama">
+    <div class="container-fluid px-0">
+      <a class="navbar-brand brand-kiri d-flex align-items-center" href="index.html">
+        <img src="img/logo.png" alt="Logo Mahathrift" class="logo-navbar">
+        <span>Mahatrift</span>
+      </a>
 
-            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMahathrift">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarMahathrift">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-            <div class="collapse navbar-collapse" id="navbarMahathrift">
-                <ul class="navbar-nav mx-auto menu-tengah">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link aktif" href="kategori.html">Kategori</a></li>
-                    <li class="nav-item"><a class="nav-link" href="tentangkami.html">Tentang Kami</a></li>
-                    <li class="nav-item"><a class="nav-link" href="pusatbantuan.html">Pusat Bantuan</a></li>
-                    <li class="nav-item"><a class="nav-link" href="iklan.html">Iklan</a></li>
-                </ul>
+      <div class="collapse navbar-collapse" id="navbarMahathrift">
+        <ul class="navbar-nav mx-auto menu-tengah">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link aktif" href="kategori.html">Kategori</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentangkami.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link" href="pusatbantuan.html">Pusat Bantuan</a></li>
+        </ul>
 
-                <div class="d-flex align-items-center area-kanan">
-                    <a href="jual.html" class="btn tombol-jual d-flex align-items-center justify-content-center">+ Jual</a>
-                    <div class="d-flex align-items-center grup-akun">
-                        <a href="#">Masuk</a>
-                        <span>|</span>
-                        <a href="#">Daftar</a>
-                    </div>
-                </div>
-            </div>
+        <div class="d-flex align-items-center area-kanan">
+          <a href="jual.html" class="btn tombol-jual d-flex align-items-center justify-content-center">+ Jual</a>
+          <div class="d-flex align-items-center grup-akun">
+            <a href="#">Masuk</a>
+            <span>|</span>
+            <a href="#">Daftar</a>
+          </div>
         </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="detail-produk-container">
+    <nav class="breadcrumb-produk d-flex align-items-center">
+      <a href="index.html">Beranda</a>
+      <span class="pemisah-breadcrumb">&rsaquo;</span>
+      <a href="kategori.html">Kategori</a>
+      <span class="pemisah-breadcrumb">&rsaquo;</span>
+      <span class="aktif-breadcrumb">Elektronik</span>
     </nav>
 
-    <main class="detail-produk-container">
-        <nav class="breadcrumb-produk d-flex align-items-center">
-            <a href="index.html">Beranda</a>
-            <span class="pemisah-breadcrumb">&rsaquo;</span>
-            <a href="kategori.html">Kategori</a>
-            <span class="pemisah-breadcrumb">&rsaquo;</span>
-            <span class="aktif-breadcrumb">Elektronik</span>
-        </nav>
+    <div class="row align-items-start bagian-atas-produk">
+      <div class="col-lg-5">
+        <div class="kotak-gambar-produk d-flex align-items-center justify-content-center">
+          <img src="img/laptop1.png" alt="Laptop Asus Vivobook 14" class="gambar-produk-utama">
+        </div>
+      </div>
 
-        <div class="row align-items-start bagian-atas-produk">
-            <div class="col-lg-5">
-                <div class="kotak-gambar-produk d-flex align-items-center justify-content-center">
-                    <img src="img/laptop1.png" alt="Laptop Asus Vivobook 14" class="gambar-produk-utama">
-                </div>
+      <div class="col-lg-7 kolom-info-produk">
+        <div class="d-flex justify-content-between align-items-start">
+          <div>
+            <h1 class="judul-produk">Laptop Asus Vivobook 14</h1>
+            <div class="baris-rating d-flex align-items-center">
+              <img src="img/bintang.png" alt="Rating" class="ikon-bintang">
+              <span class="teks-rating">4,5 (3 Rating)</span>
             </div>
+          </div>
 
-            <div class="col-lg-7 kolom-info-produk">
-                <div class="d-flex justify-content-between align-items-start">
-                    <div>
-                        <h1 class="judul-produk">Laptop Asus Vivobook 14</h1>
-                        <div class="baris-rating d-flex align-items-center">
-                            <img src="img/bintang.png" alt="Rating" class="ikon-bintang">
-                            <span class="teks-rating">4,5 (3 Rating)</span>
-                        </div>
-                    </div>
-
-                    <div class="lokasi-produk d-flex align-items-center">
-                        <img src="img/lokasi.png" alt="Lokasi" class="ikon-lokasi">
-                        <span>Depok</span>
-                    </div>
-                </div>
-
-                <p class="harga-produk">Rp. 2.400.000</p>
-
-                <div class="d-flex flex-wrap justify-content-between align-items-center baris-aksi-produk">
-                    <div class="d-flex align-items-center grup-badge">
-                        <span class="badge-produk">Elektronik</span>
-                        <span class="badge-produk">Baru</span>
-                    </div>
-
-                    <div class="d-flex align-items-center grup-tombol-kontak">
-                        <a href="#" class="tombol-bulat-kontak d-flex align-items-center justify-content-center">
-                            <img src="img/komen.png" alt="Chat Penjual" class="ikon-kontak">
-                        </a>
-                        <a href="#" class="tombol-bulat-kontak d-flex align-items-center justify-content-center">
-                            <img src="img/telepon.png" alt="Telepon Penjual" class="ikon-kontak">
-                        </a>
-                    </div>
-                </div>
-
-                <a href="laporanuser.html" class="link-laporkan d-inline-flex align-items-center">
-                    <img src="img/dangermerah.png" alt="Laporkan" class="ikon-laporkan">
-                    <span>Laporkan produk</span>
-                </a>
-            </div>
+          <div class="lokasi-produk d-flex align-items-center">
+            <img src="img/lokasi.png" alt="Lokasi" class="ikon-lokasi">
+            <span>Depok</span>
+          </div>
         </div>
 
-        <section class="profil-penjual d-flex align-items-center">
-            <a href="profil.html" class="d-flex align-items-center text-decoration-none grup-profil-penjual">
-                <div class="avatar-penjual d-flex align-items-center justify-content-center flex-shrink-0">
-                    <img src="img/profil.png" alt="Foto Penjual" class="ikon-avatar">
-                </div>
-                <div>
-                    <h2 class="nama-penjual mb-0">Anggi Komyati</h2>
-                    <p class="status-penjual mb-0">Mahasiswa PNJ</p>
-                </div>
+        <p class="harga-produk">Rp. 2.400.000</p>
+
+        <div class="d-flex flex-wrap justify-content-between align-items-center baris-aksi-produk">
+          <div class="d-flex align-items-center grup-badge">
+            <span class="badge-produk">Elektronik</span>
+            <span class="badge-produk">Baru</span>
+          </div>
+
+          <div class="d-flex align-items-center grup-tombol-kontak">
+            <a href="#" class="tombol-bulat-kontak d-flex align-items-center justify-content-center">
+              <img src="img/komen.png" alt="Chat Penjual" class="ikon-kontak">
             </a>
-        </section>
-
-        <section class="section-deskripsi">
-            <h2 class="judul-subbagian">Deskripsi</h2>
-            <p class="teks-deskripsi mb-0">
-                Dijual Laptop Asus Vivobook 14 kondisi mulus terawat, pemakaian pribadi mahasiswa untuk kuliah dan mengerjakan tugas. Performa masih sangat lancar untuk Microsoft Office, browsing, desain ringan, dan coding. Kelengkapan unit laptop serta charger original, kondisi baterai masih awet. Siap COD di area kampus PNJ atau sekitar Depok.
-            </p>
-        </section>
-
-        <section class="section-spesifikasi">
-            <h2 class="judul-subbagian">Spesifikasi Produk</h2>
-            <table class="tabel-spesifikasi">
-                <tbody>
-                    <tr>
-                        <td class="kolom-label">Merk</td>
-                        <td class="kolom-nilai">Asus</td>
-                    </tr>
-                    <tr>
-                        <td class="kolom-label">Durasi Pemakaian</td>
-                        <td class="kolom-nilai">3 Tahun</td>
-                    </tr>
-                    <tr>
-                        <td class="kolom-label">Kondisi</td>
-                        <td class="kolom-nilai">Bekas (Mulus 90%)</td>
-                    </tr>
-                    <tr>
-                        <td class="kolom-label">Kelengkapan</td>
-                        <td class="kolom-nilai">Unit Laptop &amp; Charger Original</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container-fluid">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-4">
-                    <p class="JudulFooter">MahaThrift</p>
-                </div>
-                <div class="col-lg-4">
-                    <p class="Tagline">Barang Bekas, Peluang Baru</p>
-                </div>
-                <div class="col-lg-4" id="KontakFooter">
-                    <a href="#" class="text-decoration-none text-white">
-                        <img src="img/wa.png" alt="WhatsApp MahaThrift" class="LogoFooter">
-                    </a>
-                    <a href="#" class="text-decoration-none text-white">
-                        <img src="img/ig.png" alt="Instagram MahaThrift" class="LogoFooter">
-                    </a>
-                    <a href="#" class="text-decoration-none text-white">
-                        <img src="img/call.png" alt="Telepon MahaThrift" class="LogoFooter">
-                    </a>
-                </div>
-                <hr class="Garis">
-                <div class="col-lg-12" id="HakCiptaF">
-                    <p class="HakCipta">&copy; 2025 Mahathrift. Semua hak dilindungi.</p>
-                </div>
-            </div>
+            <a href="#" class="tombol-bulat-kontak d-flex align-items-center justify-content-center">
+              <img src="img/telepon.png" alt="Telepon Penjual" class="ikon-kontak">
+            </a>
+          </div>
         </div>
-    </footer>
 
-    <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+        <a href="laporanuser.html" class="link-laporkan d-inline-flex align-items-center">
+          <img src="img/dangermerah.png" alt="Laporkan" class="ikon-laporkan">
+          <span>Laporkan produk</span>
+        </a>
+      </div>
+    </div>
+
+    <section class="profil-penjual d-flex align-items-center">
+      <a href="profil.html" class="d-flex align-items-center text-decoration-none grup-profil-penjual">
+        <div class="avatar-penjual d-flex align-items-center justify-content-center flex-shrink-0">
+          <img src="img/profil.png" alt="Foto Penjual" class="ikon-avatar">
+        </div>
+        <div>
+          <h2 class="nama-penjual mb-0">Anggi Komyati</h2>
+          <p class="status-penjual mb-0">Mahasiswa PNJ</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="section-deskripsi">
+      <h2 class="judul-subbagian">Deskripsi</h2>
+      <p class="teks-deskripsi mb-0">
+        Dijual Laptop Asus Vivobook 14 kondisi mulus terawat, pemakaian pribadi mahasiswa untuk kuliah dan mengerjakan
+        tugas. Performa masih sangat lancar untuk Microsoft Office, browsing, desain ringan, dan coding. Kelengkapan
+        unit laptop serta charger original, kondisi baterai masih awet. Siap COD di area kampus PNJ atau sekitar Depok.
+      </p>
+    </section>
+
+    <section class="section-spesifikasi">
+      <h2 class="judul-subbagian">Spesifikasi Produk</h2>
+      <table class="tabel-spesifikasi">
+        <tbody>
+          <tr>
+            <td class="kolom-label">Merk</td>
+            <td class="kolom-nilai">Asus</td>
+          </tr>
+          <tr>
+            <td class="kolom-label">Durasi Pemakaian</td>
+            <td class="kolom-nilai">3 Tahun</td>
+          </tr>
+          <tr>
+            <td class="kolom-label">Kondisi</td>
+            <td class="kolom-nilai">Bekas (Mulus 90%)</td>
+          </tr>
+          <tr>
+            <td class="kolom-label">Kelengkapan</td>
+            <td class="kolom-nilai">Unit Laptop &amp; Charger Original</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container-fluid">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-4">
+          <p class="JudulFooter">MahaThrift</p>
+        </div>
+        <div class="col-lg-4">
+          <p class="Tagline">Barang Bekas, Peluang Baru</p>
+        </div>
+        <div class="col-lg-4" id="KontakFooter">
+          <a href="#" class="text-decoration-none text-white">
+            <img src="img/wa.png" alt="WhatsApp MahaThrift" class="LogoFooter">
+          </a>
+          <a href="#" class="text-decoration-none text-white">
+            <img src="img/ig.png" alt="Instagram MahaThrift" class="LogoFooter">
+          </a>
+          <a href="#" class="text-decoration-none text-white">
+            <img src="img/call.png" alt="Telepon MahaThrift" class="LogoFooter">
+          </a>
+        </div>
+        <hr class="Garis">
+        <div class="col-lg-12" id="HakCiptaF">
+          <p class="HakCipta">&copy; 2025 Mahathrift. Semua hak dilindungi.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>

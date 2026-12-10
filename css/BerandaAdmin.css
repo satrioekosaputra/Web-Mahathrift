@@ -23,22 +23,22 @@ body {
   background-color: var(--warna-biru);
   color: var(--warna-putih);
   padding-block: 14px;
+  
 }
 .Logo img {
    height: 40px; width: auto; 
    padding-right: 16px;
+  }
+
+.Profil img {
+   height: 24px; width: auto; 
+   padding-left: 32px;
   }
 .navbar-brand{
   font-weight: 700;
 
 }
 
-
-.btn-jual {
-  background-color: var(--warna-kuning);
-  color: var(--warna-teks);
-  font-weight: 600;
-}
 
 .hero {
  margin-top: 50px;
@@ -63,31 +63,31 @@ text-align: left;
  gap:24px;
  display: flex;
  flex-direction:row;
- flex-wrap: wrap;
  justify-content: center;
+ flex-wrap: wrap;
  margin-top: 64px;
  margin-bottom: 50px;
 }
 
 .KotakR{
   background-color: var(--warna-kuning);
-  width: 350px;
+  width: auto;
   height: 147px;
   border-radius: 10px;
+  display: flex;
 }
 
 .IsiKotakR {
   display: flex;
   flex-direction: row;
-  align-items: center;
-  height: 100%;
   padding: 24px;
-  gap: 24px;
+  gap: 12px;
+  align-items: center;
 }
 
 .IsiKotakR img {
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height:auto;
   margin-right: 16px;
 }
 
@@ -126,42 +126,227 @@ text-align: left;
 }
 
 .judulStatistik {
- display: flex;
- flex-direction: row;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap:wrap;
 }
 .isiStatistik {
   display: flex;
   justify-content: center;
   width: 100%;
 }
+.isiStatistik img {
+  width: 100%;
+  max-width: 1272px;
+  height: auto;
+  object-fit: contain;
+}
+.TeksStatistik {
+  display: flex;
+  flex-direction: column;
+  
+}
 .JStatistik{
-  font-size: 35px;
-  font-weight: Bold;
+font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--warna-teks);
+  margin: 0 0 4px 0;
+}
+
+.SubJStatistik {
+ font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--warna-teks) 50%, transparent);
+  margin: 4px 0 0 0;
 }
 .dropdown{
   justify-content: right;
 }
-.KotakAktivitas{
-  margin: 42px;
+
+.SubNavigasi {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  
 }
-.KotakA{
-  height:60px;
-  background-color: var(--warna-kuning);
-  border-radius: 10px;
+.nav-pills .nav-link.active {
+  background-color: var(--warna-biru);
+  color: var(--warna-putih);
+  font-weight:semibold;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 4px 16px;
+  margin-right: 8px;
+  margin-bottom: 8px 
 }
 
-.IsiKotakA{
-  padding: 16px;
-  padding-bottom: 10px;
+.nav-pills .nav-link {
+  background-color: var(--warna-putih);
+  color: var(--warna-biru);
+  font-weight: 550;
+  border-radius: 20px;
+  font-size: 14px;
+  border: 2px solid var(--warna-biru);
+  padding: 4px 16px;
+  margin-right: 8px;
+  margin-bottom: 8px 
+}
+
+.nav-pills .nav-link.active:hover {
+  background-color:color-mix(var(--warna-biru), 50% transparent);
+  border: 2px solid color-mix(var(--warna-biru), 50% transparent);
+  color: color-mix(var(--warna-putih), 50% transparent);
+  font-weight:semibold;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 4px 16px;
+  margin-right: 8px;
+}
+
+.nav-pilss .nav-link:hover {
+  background-color: var(--warna-biru);
+  color: var(--warna-putih);
+  font-weight:semibold;
+  border-radius: 20px;
+  font-size: 14px;
+  padding: 4px 16px;
+  margin-right: 8px;
+
+}
+
+.JAktivitas{
+font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--warna-teks);
+  margin: 0 0 4px 0;
+}
+
+.Aktivitas{
+  margin: 42px;
+  gap: 24px;  
   display: flex;
-  flex-direction: row;
-  gap:24px;
+  flex-direction: column;
+  flex-wrap: wrap;
   
 }
 
-.subkotakA{
-  padding:14px;
-  width: 40px;
-  height:40px;
-  background-color: #341010;
+.KotakAktivitas .container-fluid{
+  gap: 24px;
+  display: flex;
+  flex-direction: column;
+  
+  
+}
+.KotakA{
+  height: 118px;
+  background-color: var(--warna-putih);
+  border-radius: 10px;
+  padding-right:16px;
+}
+
+
+.IsiKotakA{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 100%;
+}
+
+.TeksKotakA{
+  display: flex;
+  flex-direction: column;
+  gap:4px;
+  margin: 26px 26px 32px 32px;
+}
+
+.TeksAktivitas{
+  font-size: 20px;
+  font-weight: 550;
+  color: var(--warna-teks);
+  margin: 0px;
+}
+.subkotakA img{
+  height: 118px;
+  width: auto;
+  align-items: center;
+}
+
+.SubTeksAktivitas{
+  font-size: 14px;
+  font-weight: 500px;
+  color: var(--warna-teks);
+  margin: 0px;
+}
+
+.Keterangan{
+  margin-left: auto;
+ font-size: 18px;
+ font-weight: 700;
+}
+
+.Keterangan p {
+  margin-bottom: 0;
+ 
+}
+
+ .statusP{
+  background-color: var(--warna-hijau);
+  font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  color: var(--warna-putih);
+  margin-left: 16px;
+}
+.status-produk-DZ{
+  background-color: var(--warna-hijau);
+  font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  color: var(--warna-putih);
+  margin-left: auto;
+}
+.statusS
+{
+  background-color: var(--warna-kuning);
+ font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin-left: 16px;
+}
+
+.status-produk-M{
+  background-color: var(--warna-kuning);
+ font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin-left: auto;
+}
+
+.statusM{
+  background-color: var(--warna-merah);
+ font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: var(--warna-putih);
+  margin-left:16px;
+}
+
+.status-produk-DT{
+  background-color: var(--warna-merah);
+ font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: var(--warna-putih);
+  margin-left: auto;
+}
+
+
+.KotakA:hover {
+  box-shadow: color-mix(var(--warna-kuning), 70% transparent) 0px 2px 10px;
+  transform: translateY(-2px);
 }

@@ -10,112 +10,33 @@ body {
     color: #122F54;
 }
 
-.navbar-utama {
-    background-color: #122F54;
-    height: 80px;
-    padding: 0 40px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+
+
+
+.frame-1440 {
+  max-width: 1440px;
+  margin-inline: auto;
 }
 
-.menu-tengah a.aktif {
-    background-color: #FFFFFF;
-    color: #122F54;
-    font-weight: 600;
-    padding: 5px 20px;
-    border-radius: 20px;
+.navbar-maha {
+  background-color: #122F54;
+  color: #FFFFFF;
+  padding-block: 14px;
+}
+.Logo img {
+   height: 40px; width: auto; 
+   padding-right: 16px;
+  }
+.navbar-brand{
+  font-weight: 700;
+
 }
 
-.brand-kiri {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    text-decoration: none;
-    color: #FFFFFF;
-    font-size: 36px;
-    font-weight: 600;
-    letter-spacing: -0.5px;
-}
 
-.brand-kiri img {
-    width: 125px;
-    height: 48px;
-    object-fit: contain;
-    object-position: left center;
-}
-
-.logo-navbar {
-    width: 50px;
-    height: 68px;
-    object-fit: contain;
-}
-
-.menu-tengah {
-    list-style: none;
-    display: flex;
-    align-items: center;
-    gap: 24px;
-}
-
-.menu-tengah a {
-    text-decoration: none;
-    color: #FFFFFF;
-    font-size: 16px;
-    font-weight: 400;
-    border-radius: 22px;
-}
-
-.menu-tengah a:hover {
-    color: #F7B648;
-}
-
-.menu-tengah a.aktif {
-    background-color: #FFFFFF;
-    color: #122F54;
-    font-weight: 600;
-}
-
-.area-kanan {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-}
-
-.tombol-jual {
-    background-color: #FFFFFF;
-    color: #122F54;
-    width: 90px;
-    height: 39px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.tombol-jual:hover {
-    background-color: #F7B648;
-    color: #122F54;
-}
-
-.grup-akun {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #FFFFFF;
-    font-size: 14px;
-}
-
-.grup-akun a {
-    text-decoration: none;
-    color: #FFFFFF;
-}
-
-.grup-akun a:hover {
-    color: #F7B648;
+.btn-jual {
+  background-color: #f7b648;
+  color:#000000;
+  font-weight: 600;
 }
 
 /* Kontainer Utama */
@@ -357,8 +278,8 @@ body {
 
 .footer {
   margin-top: 40px;
-  background-color: var(--warna-biru);
-  color: var(--warna-putih);
+  background-color: #122F54;
+  color: #FFFFFF;
   padding-block: 40px;
   text-align: center;
 }
@@ -408,5 +329,5 @@ p.HakCipta {
   font-size: 14px;
   font-weight: 400;
   margin: 0;
-  color: color-mix(in srgb, var(--warna-putih) 60%, transparent);
+  color: color-mix(in srgb, #FFFFFF 60%, transparent);
 }
