@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,15 +6,35 @@
     <title>Barang Favorit - Mahathrift</title>
 
     <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="barangFav.css">
+    <link rel="stylesheet" href="css/barangFav.css">
 </head>
-
 <body>
 
     <!-- NAVBAR -->
    <div class="frame-1440">
       <nav class="navbar navbar-expand-lg navbar-dark navbar-maha px-4 px-lg-5">
         <div class="container-fluid" id="IsiNav">
+<<<<<<< HEAD
+            <div class="Logo">
+                <img src="img/logo.png" alt="LogoN">
+            </div>
+
+            <a class="navbar-brand" href="#">MahaThrift</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMaha">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMaha">
+                <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="BerandaAdmin.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ModerasiBarang.html">Moderasi Barang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="PusatBantuan.html">Pusat Bantuan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="iklan.html">Iklan</a></li>
+                </ul>
+            </div>
+=======
           <div class="Logo">
             <img src="img/logo.png" alt="LogoN">
           </div>
@@ -28,109 +47,86 @@
               <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
               <li class="nav-item"><a class="nav-link" href="#">Kategori</a></li>
               <li class="nav-item"><a class="nav-link" href="#">Pusat Bantuan</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Iklan</a></li>
             </ul>
             <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0 ms-lg-3">
               <a href="#" class="btn btn-jual">+ jual</a>
               <span class="text-white small">Masuk | Daftar</span>
             </div>
           </div>
+>>>>>>> 08494a91853ec2351657d634945aa826f7ef8319
         </div>
       </nav> 
 
-
     <!-- KONTEN UTAMA -->
-    <main class="produk-main">
+    <main class="container produk-main">
 
-        <!-- BREADCRUMB -->
-        <nav class="breadcrumb">
-            <a href="#">Beranda</a>
-            <span>›</span>
-            <a href="profil.html">Profile</a>
-        </nav>
+        <div class="profil-breadcrumb">
+            <a href="BerandaAdmin.html">Beranda</a> &gt; <a href="profil.html">Profil</a>
+        </div>
 
-        <!-- JUDUL -->
-        <h1 class="judul-halaman">Profil Saya</h1>
+        <h1 class="profil-title">Profil Saya</h1>
 
-
-        <!-- BANNER PROFIL -->
+        <!-- KARTU PROFIL -->
         <section class="profil-card">
-
-            <div class="profil-foto">
-                <div class="ikon-orang">
-                    <div class="kepala-orang"></div>
-                    <div class="badan-orang"></div>
-                </div>
-
-                <div class="ikon-tambah">+</div>
+            <div class="profil-avatar">
+                <span>👤</span>
+                <span class="profil-tambah">+</span>
             </div>
 
-            <div class="profil-identitas">
-                <h2>Ayessha</h2>
+            <div class="profil-info">
+                <h3>Ayessha</h3>
                 <p>ayessha@gmail.com</p>
             </div>
 
             <div class="profil-statistik">
-
-                <div class="statistik-item">
-                    <span class="ikon-statistik">🛒</span>
+                <div class="profil-stat">
+                    <span class="stat-icon">🛒</span>
                     <div>
                         <strong>12</strong>
-                        <p>Barang Terjual</p>
+                        <small>Barang Terjual</small>
                     </div>
                 </div>
 
-                <div class="statistik-item">
-                    <span class="ikon-statistik">🛒</span>
+                <div class="profil-stat">
+                    <span class="stat-icon">🛒</span>
                     <div>
                         <strong>12</strong>
-                        <p>Barang diunggah</p>
+                        <small>Barang Disimpan</small>
                     </div>
                 </div>
 
-                <div class="statistik-item">
-                    <span class="ikon-statistik">🛒</span>
+                <div class="profil-stat">
+                    <span class="stat-icon">🛒</span>
                     <div>
                         <strong>12</strong>
-                        <p>Barang dikembalikan</p>
+                        <small>Barang Dipasarkan</small>
                     </div>
                 </div>
-
             </div>
 
-            <a href="editprofil.html" class="btn-edit-profil">✎ Edit Profil</a>
-
+            <a href="editprofil.html" class="profil-edit">✏ Edit Profil</a>
         </section>
 
-
-        <!-- FILTER DAN PENCARIAN -->
+        <!-- TAB PROFIL DAN PENCARIAN -->
         <section class="toolbar">
-
-            <div class="filter-tabs">
-                <a href="#" class="filter">Aktivitas Terbaru</a>
-
-                <a href="produksaya.html" class="filter">Produk Saya</a>
-
-                <a href="barangfavorit.html" class="filter active">Barang Favorit</a>
+            <div class="profil-tab">
+                <a href="profil.html">Aktivitas Terbaru</a>
+                <a href="produksaya.html">Produk Saya</a>
+                <a href="barangfavorit.html" class="tab-aktif">Barang Favorit</a>
             </div>
 
             <label class="search-box">
                 <span>⌕</span>
                 <input type="search" id="cari" placeholder="Cari nama produk...">
             </label>
-
         </section>
-
 
         <!-- DAFTAR BARANG FAVORIT -->
         <section class="produk-grid" id="daftar-produk">
 
-            <!-- PRODUK 1 -->
             <a href="#" class="produk-card" data-nama="hoodie oversize">
-
                 <div class="produk-gambar">
                     <span class="ikon-favorit">♥</span>
-
                     <svg viewBox="0 0 160 140">
                         <path d="M40 20c0-10 12-16 40-16s40 6 40 16l30 18v60l-22 6-6-38v70H38V66l-6 38-22-6V38z" fill="#8a8a8a"/>
                         <path d="M52 22c4-10 14-14 28-14s24 4 28 14l-6 22H58z" fill="#6f6f6f"/>
@@ -139,7 +135,6 @@
                         <path d="M80 46v84" stroke="#555" stroke-width="2"/>
                     </svg>
                 </div>
-
                 <div class="produk-info">
                     <span class="kategori-produk">Perlengkapan Rumah Tangga</span>
                     <h3>Hoodie Oversize</h3>
@@ -147,16 +142,12 @@
                     <strong>Rp 150.000</strong>
                     <span class="lokasi-produk">♙ Depok</span>
                 </div>
-
             </a>
 
-
-            <!-- PRODUK 2 -->
+            <!-- TAS RANSEL 1 -->
             <a href="#" class="produk-card" data-nama="tas ransel">
-
                 <div class="produk-gambar">
                     <span class="ikon-favorit">♥</span>
-
                     <svg viewBox="0 0 160 160">
                         <path d="M58 30c0-18 44-18 44 0" fill="none" stroke="#2b2b2b" stroke-width="7"/>
                         <rect x="26" y="40" width="108" height="112" rx="40" fill="#2f2f2f"/>
@@ -167,7 +158,6 @@
                         <path d="M40 60c20-16 60-16 80 0" fill="none" stroke="#444" stroke-width="3"/>
                     </svg>
                 </div>
-
                 <div class="produk-info">
                     <span class="kategori-produk">Perlengkapan Rumah Tangga</span>
                     <h3>Tas Ransel</h3>
@@ -175,16 +165,12 @@
                     <strong>Rp 85.000</strong>
                     <span class="lokasi-produk">♙ Depok</span>
                 </div>
-
             </a>
 
-
-            <!-- PRODUK 3 -->
+            <!-- TAS RANSEL 2 -->
             <a href="#" class="produk-card" data-nama="tas ransel">
-
                 <div class="produk-gambar">
                     <span class="ikon-favorit">♥</span>
-
                     <svg viewBox="0 0 160 160">
                         <path d="M58 30c0-18 44-18 44 0" fill="none" stroke="#2b2b2b" stroke-width="7"/>
                         <rect x="26" y="40" width="108" height="112" rx="40" fill="#2f2f2f"/>
@@ -195,7 +181,6 @@
                         <path d="M40 60c20-16 60-16 80 0" fill="none" stroke="#444" stroke-width="3"/>
                     </svg>
                 </div>
-
                 <div class="produk-info">
                     <span class="kategori-produk">Perlengkapan Rumah Tangga</span>
                     <h3>Tas Ransel</h3>
@@ -203,16 +188,12 @@
                     <strong>Rp 85.000</strong>
                     <span class="lokasi-produk">♙ Depok</span>
                 </div>
-
             </a>
 
-
-            <!-- PRODUK 4 -->
+            <!-- TAS RANSEL 3 -->
             <a href="#" class="produk-card" data-nama="tas ransel">
-
                 <div class="produk-gambar">
                     <span class="ikon-favorit">♥</span>
-
                     <svg viewBox="0 0 160 160">
                         <path d="M58 30c0-18 44-18 44 0" fill="none" stroke="#2b2b2b" stroke-width="7"/>
                         <rect x="26" y="40" width="108" height="112" rx="40" fill="#2f2f2f"/>
@@ -223,7 +204,6 @@
                         <path d="M40 60c20-16 60-16 80 0" fill="none" stroke="#444" stroke-width="3"/>
                     </svg>
                 </div>
-
                 <div class="produk-info">
                     <span class="kategori-produk">Perlengkapan Rumah Tangga</span>
                     <h3>Tas Ransel</h3>
@@ -231,16 +211,12 @@
                     <strong>Rp 85.000</strong>
                     <span class="lokasi-produk">♙ Depok</span>
                 </div>
-
             </a>
 
-
-            <!-- PRODUK 5 -->
+            <!-- TAS RANSEL 4 -->
             <a href="#" class="produk-card" data-nama="tas ransel">
-
                 <div class="produk-gambar">
                     <span class="ikon-favorit">♥</span>
-
                     <svg viewBox="0 0 160 160">
                         <path d="M58 30c0-18 44-18 44 0" fill="none" stroke="#2b2b2b" stroke-width="7"/>
                         <rect x="26" y="40" width="108" height="112" rx="40" fill="#2f2f2f"/>
@@ -251,7 +227,6 @@
                         <path d="M40 60c20-16 60-16 80 0" fill="none" stroke="#444" stroke-width="3"/>
                     </svg>
                 </div>
-
                 <div class="produk-info">
                     <span class="kategori-produk">Perlengkapan Rumah Tangga</span>
                     <h3>Tas Ransel</h3>
@@ -259,20 +234,42 @@
                     <strong>Rp 85.000</strong>
                     <span class="lokasi-produk">♙ Depok</span>
                 </div>
-
             </a>
 
         </section>
-
     </main>
-
 
     <!-- FOOTER -->
    <footer class="footer">
         <div class="container-fluid">
+<<<<<<< HEAD
+            <div class="row align-items-center g-4">
+                <div class="col-lg-4">
+                    <p class="JudulFooter">MahaThrift</p>
+                </div>
+                <div class="col-lg-4">
+                    <p class="Tagline">Barang Bekas, Peluang Baru</p>
+                </div>
+                <div class="col-lg-4" id="KontakFooter">
+                    <a href="#" class="text-decoration-none text-white">
+                        <img src="img/wa.png" alt="WhatsApp" class="LogoFooter">
+                    </a>
+                    <a href="#" class="text-decoration-none text-white">
+                        <img src="img/ig.png" alt="Instagram" class="LogoFooter">
+                    </a>
+                    <a href="#" class="text-decoration-none text-white">
+                        <img src="img/call.png" alt="Telepon" class="LogoFooter">
+                    </a>
+                </div>
+                <hr class="Garis">
+                <div class="col-lg-12" id="HakCiptaF">
+                    <p class="HakCipta">© 2024 MahaThrift. All rights reserved.</p>
+                </div>
+=======
           <div class="row align-items-center g-4">
             <div class="col-lg-4">
               <p class="JudulFooter">MahaThrift</p>
+>>>>>>> 08494a91853ec2351657d634945aa826f7ef8319
             </div>
              <div class="col-lg-4">
               <p class="Tagline">Barang Bekas, Peluang Baru</p>
@@ -296,7 +293,6 @@
         </div>
       </footer>
 
-
     <!-- PENCARIAN PRODUK -->
     <script>
         const inputCari = document.getElementById('cari');
@@ -318,6 +314,5 @@
     </script>
 
     <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
-
 </body>
 </html>
